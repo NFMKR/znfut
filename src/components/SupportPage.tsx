@@ -149,7 +149,7 @@ export function SupportPage() {
                 className="bg-white p-10 border border-gray-100 hover:border-gray-200 transition-colors cursor-pointer group flex flex-col items-center text-center"
               >
                 <div className="mb-6">
-                  <Icon className="w-8 h-8 text-gray-900 group-hover:text-[#0D9488] transition-colors duration-300" strokeWidth={1.5} />
+                  <Icon className="w-8 h-8 text-gray-900 group-hover:text-brand transition-colors duration-300" strokeWidth={1.5} />
                 </div>
                 <h3 className="text-lg font-medium text-gray-900 mb-3">{card.title}</h3>
                 <p className="text-gray-500 text-[13px] leading-relaxed font-light">{card.content}</p>
@@ -228,7 +228,7 @@ export function SupportPage() {
                   value={formData.name}
                   onChange={handleInputChange}
                   placeholder={t('support.form.name')}
-                  className="bg-white px-5 py-4 text-[14px] border border-gray-200 outline-none focus:border-[#0D9488] focus:ring-1 focus:ring-[#0D9488]/20 transition-colors placeholder:text-gray-400"
+                  className="bg-white px-5 py-4 text-[14px] border border-gray-200 outline-none focus:border-brand focus:ring-1 focus:ring-brand/20 transition-colors placeholder:text-gray-400"
                 />
                 <input
                   type="email"
@@ -236,7 +236,7 @@ export function SupportPage() {
                   value={formData.email}
                   onChange={handleInputChange}
                   placeholder={t('support.form.email')}
-                  className="bg-white px-5 py-4 text-[14px] border border-gray-200 outline-none focus:border-[#0D9488] focus:ring-1 focus:ring-[#0D9488]/20 transition-colors placeholder:text-gray-400"
+                  className="bg-white px-5 py-4 text-[14px] border border-gray-200 outline-none focus:border-brand focus:ring-1 focus:ring-brand/20 transition-colors placeholder:text-gray-400"
                 />
               </div>
               <input
@@ -253,12 +253,12 @@ export function SupportPage() {
                 onChange={handleInputChange}
                 placeholder={t('support.form.content')}
                 rows={4}
-                className="bg-white px-5 py-4 text-[14px] border border-gray-200 outline-none focus:border-[#0D9488] focus:ring-1 focus:ring-[#0D9488]/20 transition-colors resize-none placeholder:text-gray-400"
+                className="bg-white px-5 py-4 text-[14px] border border-gray-200 outline-none focus:border-brand focus:ring-1 focus:ring-brand/20 transition-colors resize-none placeholder:text-gray-400"
               ></textarea>
               <button 
                 type="submit" 
                 disabled={loading}
-                className="bg-[#0F766E] hover:bg-[#134E4A] disabled:bg-gray-400 text-white py-4 font-medium transition-colors mt-4 text-[14px] tracking-wide flex items-center justify-center gap-2"
+                className="bg-brand hover:bg-brand-active disabled:bg-gray-400 text-white py-4 font-medium transition-colors mt-4 text-[14px] tracking-wide flex items-center justify-center gap-2"
               >
                 {loading ? (
                   <>

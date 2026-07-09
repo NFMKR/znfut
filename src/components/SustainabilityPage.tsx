@@ -75,7 +75,7 @@ export function SustainabilityPage() {
                 className="bg-white p-10 border border-gray-100 hover:border-gray-200 transition-colors flex flex-col items-center text-center group"
               >
                 <div className="mb-6">
-                  <Icon className="w-8 h-8 text-gray-900 group-hover:text-[#0D9488] transition-colors duration-300" strokeWidth={1.5} />
+                  <Icon className="w-8 h-8 text-gray-900 group-hover:text-brand transition-colors duration-300" strokeWidth={1.5} />
                 </div>
                 <h3 className="text-lg font-medium text-gray-900 mb-3">{item.title}</h3>
                 <p className="text-gray-500 text-[13px] leading-relaxed font-light">{item.content}</p>

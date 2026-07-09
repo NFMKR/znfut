@@ -48,7 +48,7 @@ export default function App() {
   return (
     <Router>
       <ScrollToTop />
-      <div className="min-h-screen bg-page font-sans text-gray-900 selection:bg-[#0D9488] selection:text-white">
+      <div className="min-h-screen bg-page font-sans text-gray-900 selection:bg-brand selection:text-white">
         <Header />
         <main>
           <Routes>

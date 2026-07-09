@@ -132,17 +132,17 @@ export function AboutPage() {
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                     transition={{ delay: i * 0.1, duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-                    className="group bg-white border border-gray-100 p-8 lg:p-10 hover:border-teal-200 hover:shadow-xl hover:shadow-teal-50 transition-all duration-300"
+                    className="group bg-white border border-gray-100 p-8 lg:p-10 hover:border-brand/20 hover:shadow-xl hover:shadow-brand/5 transition-all duration-300"
                   >
                     <div className="flex items-start gap-6">
-                      <div className="shrink-0 w-14 h-14 bg-[#0F766E] rounded-full flex items-center justify-center group-hover:bg-[#0D9488] transition-colors duration-300">
+                      <div className="shrink-0 w-14 h-14 bg-brand-hover rounded-full flex items-center justify-center group-hover:bg-brand transition-colors duration-300">
                         <Icon className="w-6 h-6 text-white" strokeWidth={1.5} />
                       </div>
                       <div className="flex-1 min-w-0">
                         <div className="text-3xl lg:text-4xl font-medium text-gray-900 tracking-tight mb-3">
                           {item.year}
                         </div>
-                        <div className="w-8 h-[2px] bg-[#0D9488] mb-5"></div>
+                        <div className="w-8 h-[2px] bg-brand mb-5"></div>
                         <p className="text-gray-500 text-[15px] leading-relaxed font-light">
                           {item.text}
                         </p>

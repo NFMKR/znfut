@@ -177,13 +177,13 @@ export function NewsPage() {
               </div>
               <div className="md:col-span-7 flex flex-col justify-center lg:pl-8">
                 <div className="flex items-center gap-4 mb-4">
-                  <span className="text-[11px] font-medium tracking-widest uppercase text-[#0D9488]">
+                  <span className="text-[11px] font-medium tracking-widest uppercase text-brand">
                     {item.category}
                   </span>
                   <span className="w-1 h-1 bg-gray-300 rounded-full"></span>
                   <span className="text-[12px] text-gray-400 font-medium tracking-widest uppercase">{item.date}</span>
                 </div>
-                <h3 className="text-2xl font-medium text-gray-900 mb-4 group-hover:text-[#0D9488] transition-colors leading-snug">
+                <h3 className="text-2xl font-medium text-gray-900 mb-4 group-hover:text-brand transition-colors leading-snug">
                   {item.title}
                 </h3>
                 <p className="text-gray-500 text-[14px] leading-relaxed font-light line-clamp-3">

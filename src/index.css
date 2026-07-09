@@ -1,16 +1,18 @@
 @import "tailwindcss";
 
 @theme {
-  --color-brand: #0D9488;
-  --color-brand-hover: #0F766E;
-  --color-brand-light: #F0FDFA;
+  --color-brand: #0F5C4D;
+  --color-brand-hover: #0A3F34;
+  --color-brand-active: #082E26;
+  --color-brand-light: #F0F7F5;
+  --color-brand-soft: rgba(15, 92, 77, 0.08);
 }
 
-/* 页面背景：顶部极淡 Teal 水汽光晕 + 纯白主体，营造"健康清新"氛围但不失极简质感 */
+/* 页面背景：顶部极淡零碳绿光晕 + 冷白主体，营造"科技、绿色、能源"氛围 */
 .bg-page {
   background:
-    radial-gradient(ellipse 90% 60% at 50% -10%, rgba(13, 148, 136, 0.06), transparent 70%),
-    linear-gradient(180deg, #FAFEFC 0%, #FFFFFF 320px);
+    radial-gradient(ellipse 90% 60% at 50% -10%, rgba(15, 92, 77, 0.06), transparent 70%),
+    linear-gradient(180deg, #F5FBF9 0%, #FFFFFF 320px);
   background-attachment: fixed;
 }
 

@@ -70,7 +70,7 @@ export default function Dashboard() {
                 <div className="text-3xl font-medium text-gray-900 mb-2">
                   {value}
                   {isMessageCard && stats && stats.unreadMessages > 0 && (
-                    <span className="ml-2 text-sm font-medium text-[#0D9488]">
+                    <span className="ml-2 text-sm font-medium text-brand">
                       ({stats.unreadMessages}未读)
                     </span>
                   )}

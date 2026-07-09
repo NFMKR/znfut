@@ -145,8 +145,8 @@ export function ProductsPage() {
             onClick={() => setSelectedCategory(null)}
             className={`px-6 py-2 rounded-full text-[13px] font-medium transition-all ${
               selectedCategory === null
-                ? 'bg-[#0F766E] text-white border border-[#0F766E]'
-                : 'bg-white text-gray-600 hover:bg-teal-50 hover:border-teal-200 border border-gray-200'
+                ? 'bg-brand-hover text-white border border-brand-hover'
+                : 'bg-white text-gray-600 hover:bg-brand-light hover:border-brand/20 border border-gray-200'
             }`}
           >
             {t('products.allProducts')}
@@ -157,8 +157,8 @@ export function ProductsPage() {
               onClick={() => setSelectedCategory(category.title)}
               className={`px-6 py-2 rounded-full text-[13px] font-medium transition-all ${
                 selectedCategory === category.title
-                  ? 'bg-[#0F766E] text-white border border-[#0F766E]'
-                  : 'bg-white text-gray-600 hover:bg-teal-50 hover:border-teal-200 border border-gray-200'
+                  ? 'bg-brand-hover text-white border border-brand-hover'
+                  : 'bg-white text-gray-600 hover:bg-brand-light hover:border-brand/20 border border-gray-200'
               }`}
             >
               {category.title}
@@ -187,7 +187,7 @@ export function ProductsPage() {
                 <div className="text-[11px] text-gray-400 font-medium tracking-widest uppercase mb-3">
                   {product.category}
                 </div>
-                <h3 className="text-lg font-medium text-gray-900 mb-2 group-hover:text-[#0D9488] transition-colors">
+                <h3 className="text-lg font-medium text-gray-900 mb-2 group-hover:text-brand transition-colors">
                   {product.name}
                 </h3>
                 <p className="text-gray-500 text-[14px] leading-relaxed font-light mb-4 line-clamp-2">
@@ -195,7 +195,7 @@ export function ProductsPage() {
                 </p>
                 <Link
                   to={`/products/${product.id}`}
-                  className="inline-flex items-center gap-2 text-gray-900 font-medium text-[13px] group/btn transition-colors hover:text-[#0D9488]"
+                  className="inline-flex items-center gap-2 text-gray-900 font-medium text-[13px] group/btn transition-colors hover:text-brand"
                 >
                   {t('products.learnDetail')}
                   <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />

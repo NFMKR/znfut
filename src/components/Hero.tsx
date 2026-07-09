@@ -17,7 +17,7 @@ export function Hero() {
               viewport={{ once: true }}
               className="flex items-center gap-3 mb-8"
             >
-              <div className="w-8 h-[1px] bg-[#0D9488]"></div>
+              <div className="w-8 h-[1px] bg-brand"></div>
               <span className="text-gray-500 text-[11px] font-medium tracking-[0.3em] uppercase">{t('home.featuredStory')}</span>
             </motion.div>
             <motion.h1

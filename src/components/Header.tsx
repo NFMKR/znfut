@@ -58,10 +58,10 @@ export function Header() {
                 <Link to={item.path} className="relative text-[14px] font-medium text-gray-600 hover:text-gray-900 transition-colors group">
                   {item.label}
                   {isActive && (
-                    <span className="absolute -bottom-2 left-1/2 -translate-x-1/2 w-4 h-0.5 bg-[#0D9488] rounded-full"></span>
+                    <span className="absolute -bottom-2 left-1/2 -translate-x-1/2 w-4 h-0.5 bg-brand rounded-full"></span>
                   )}
                   {!isActive && (
-                    <span className="absolute -bottom-2 left-1/2 -translate-x-1/2 w-0 h-0.5 bg-[#0D9488] rounded-full transition-all duration-300 group-hover:w-4 opacity-0 group-hover:opacity-100"></span>
+                    <span className="absolute -bottom-2 left-1/2 -translate-x-1/2 w-0 h-0.5 bg-brand rounded-full transition-all duration-300 group-hover:w-4 opacity-0 group-hover:opacity-100"></span>
                   )}
                 </Link>
               </div>

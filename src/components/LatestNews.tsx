@@ -85,7 +85,7 @@ export function LatestNews() {
                 <div className="text-gray-400 text-[11px] font-medium tracking-widest uppercase mb-3">
                   {item.date}
                 </div>
-                <h3 className="text-lg font-medium text-gray-900 mb-3 group-hover:text-[#0D9488] transition-colors leading-snug">
+                <h3 className="text-lg font-medium text-gray-900 mb-3 group-hover:text-brand transition-colors leading-snug">
                   {item.title}
                 </h3>
                 <p className="text-gray-500 text-[14px] leading-relaxed font-light line-clamp-2">
