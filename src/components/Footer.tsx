@@ -49,7 +49,7 @@ export function Footer() {
           <div className="lg:col-span-5 pr-8">
             <Link to="/" className="flex items-center gap-2 mb-8 cursor-pointer group">
               <img
-                src="/logo.jpg"
+                src="/logo.png"
                 alt={t('nav.brandName')}
                 className="w-22 h-22 -my-3 object-contain transition-transform group-hover:scale-105 duration-300"
               />
