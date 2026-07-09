@@ -22,7 +22,8 @@ i18n
       zh: { translation: zh },
       ja: { translation: ja },
     },
-    fallbackLng: 'en',
+    lng: 'zh',
+    fallbackLng: 'zh',
     supportedLngs: ['en', 'zh', 'ja'],
     // languageOnly: 'zh-CN' / 'zh-TW' / 'ja-JP' 都当作 'zh' / 'ja' 处理
     load: 'languageOnly',
@@ -31,7 +32,7 @@ i18n
       escapeValue: false,
     },
     detection: {
-      order: ['localStorage', 'navigator', 'htmlTag'],
+      order: ['localStorage', 'htmlTag'],
       lookupLocalStorage: 'i18nextLng',
       caches: ['localStorage'],
     },

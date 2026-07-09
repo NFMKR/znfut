@@ -40,7 +40,7 @@ export function Header() {
         {/* Logo */}
         <Link to="/" className="flex items-center gap-2 cursor-pointer group">
           <img
-            src="/logo.png"
+            src="/logo.jpg"
             alt={t('nav.brandName')}
             className="w-28 h-28 -my-5 object-contain transition-transform group-hover:scale-105 duration-300"
           />

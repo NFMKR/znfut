@@ -62,10 +62,10 @@ export function Hero() {
           >
             <div className="relative aspect-[4/3] w-full overflow-hidden">
               <img
-                src="https://images.unsplash.com/photo-1516972810927-80185027ca84?q=80&w=1200&auto=format&fit=crop"
-                srcSet="https://images.unsplash.com/photo-1516972810927-80185027ca84?q=80&w=600&auto=format&fit=crop 600w, https://images.unsplash.com/photo-1516972810927-80185027ca84?q=80&w=1200&auto=format&fit=crop 1200w"
+                src="https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=1200&auto=format&fit=crop"
+                srcSet="https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=600&auto=format&fit=crop 600w, https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=1200&auto=format&fit=crop 1200w"
                 sizes="(max-width: 768px) 100vw, 50vw"
-                alt="Children drinking water"
+                alt="中能未来零碳综合能源服务"
                 className="w-full h-full object-cover"
                 loading="eager"
                 fetchPriority="high"

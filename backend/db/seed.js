@@ -15,147 +15,236 @@ async function seedAdmin() {
 }
 
 async function seedContent() {
-  // 核心业务：4 个业务模块，每个含多语言翻译（en / ja）及关联产品
+  // 核心业务：8 个业务模块，每个含多语言翻译（en / ja）及关联服务
   const coreBusiness = [
     {
-      title: '智能水杯',
-      subtitle: '指纹识别智能水杯，安全卫生，防止拿错。',
-      image: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=A%20colorful%20kids%20smart%20water%20bottle%20with%20fingerprint%20recognition%20lock%20on%20a%20clean%20white%20background%2C%20product%20photography%2C%20soft%20studio%20lighting%2C%20high%20detail&image_size=landscape_4_3',
+      title: '售电业务',
+      subtitle: '帮助用户降低用电成本，完成绿色转型。已服务 1 万用户，累计交易 300 亿千瓦时。',
+      image: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=1000&auto=format&fit=crop',
       translations: {
-        en: { title: 'Smart Water Bottles', subtitle: 'Fingerprint-recognized smart water bottles — safe, hygienic, and mix-up proof.' },
-        ja: { title: 'スマート水杯', subtitle: '指紋認識スマート水杯、安全・衛生的、取り間違い防止。' },
+        en: { title: 'Electricity Sales', subtitle: 'Help users reduce electricity costs and complete green transformation. Served 10,000+ users with 30 billion kWh traded.' },
+        ja: { title: '電力販売事業', subtitle: 'ユーザーの電気代削減とグリーン転型を支援。1万以上のユーザーに累計300億kWhの取引を実現。' },
       },
       products: [
         {
-          name: '儿童指纹智能水杯 Pro',
-          desc: '配备指纹识别与LED屏，专为3-12岁儿童设计，安全卫生防拿错。',
-          image: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=A%20premium%20kids%20smart%20water%20bottle%20with%20fingerprint%20lock%20and%20LED%20display%2C%20product%20photography%2C%20clean%20white%20background&image_size=landscape_4_3',
+          name: '全流程售电代理',
+          desc: '提供用电分析、交易策略制定、交易执行、结算对账等全流程服务。',
+          image: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=1000&auto=format&fit=crop',
           translations: {
-            en: { name: "Kids' Fingerprint Smart Bottle Pro", desc: 'Fingerprint recognition with LED display, designed for kids aged 3-12. Safe, hygienic, mix-up proof.' },
-            ja: { name: 'キッズ指紋認識スマート水杯 Pro', desc: '指紋認識とLEDディスプレイを搭載、3-12歳向けに設計。安全・衛生的、取り間違い防止。' },
+            en: { name: 'Full-Process Electricity Sales Agency', desc: 'Comprehensive services including power analysis, trading strategy, execution, and settlement reconciliation.' },
+            ja: { name: 'フルプロセス電力販売代理', desc: '電力使用分析、取引戦略策定、取引実行、決算照合などのフルプロセスサービス。' },
           },
         },
         {
-          name: '儿童智能水杯 Mini',
-          desc: '小巧便携设计，适合3-6岁儿童小手握持，轻量易携。',
-          image: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=A%20compact%20colorful%20kids%20smart%20water%20bottle%2C%20mini%20size%2C%20product%20photography%2C%20clean%20white%20background&image_size=landscape_4_3',
+          name: '用电成本优化方案',
+          desc: '基于大数据与电力市场研判，为企业定制降本增效方案。',
+          image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1000&auto=format&fit=crop',
           translations: {
-            en: { name: "Kids' Smart Bottle Mini", desc: 'Compact and portable, designed for small hands of kids aged 3-6. Lightweight and easy to carry.' },
-            ja: { name: 'キッズスマート水杯 Mini', desc: '小さくて持ち運び便利、3-6歳児の小さな手に適合、軽量で携帯しやすい。' },
-          },
-        },
-        {
-          name: '儿童智能水杯 Plus',
-          desc: '大容量设计，适合户外活动与上学使用，续航持久。',
-          image: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=A%20large%20capacity%20kids%20smart%20water%20bottle%20with%20straw%20and%20colorful%20protective%20sleeve%2C%20product%20photography&image_size=landscape_4_3',
-          translations: {
-            en: { name: "Kids' Smart Bottle Plus", desc: 'Large capacity design, perfect for outdoor activities and school. Long-lasting battery life.' },
-            ja: { name: 'キッズスマート水杯 Plus', desc: '大容量設計、アウトドア活動や登校に適し、バッテリー持ちが長い。' },
+            en: { name: 'Electricity Cost Optimization', desc: 'Custom cost-reduction solutions based on big data and power market analysis.' },
+            ja: { name: '電気代最適化ソリューション', desc: 'ビッグデータと電力市場分析に基づくコスト削減ソリューション。' },
           },
         },
       ],
     },
     {
-      title: '饮水App',
-      subtitle: '同步饮水曲线，个性化饮水计划管理。',
-      image: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Flat%20lay%20of%20a%20smartphone%20showing%20a%20water%20drinking%20tracking%20app%20next%20to%20a%20colorful%20kids%20smart%20water%20bottle%2C%20clean%20minimal%20white%20background%2C%20soft%20studio%20lighting%2C%20product%20photography&image_size=landscape_4_3',
+      title: '电力交易托管',
+      subtitle: '依托电力交易辅助决策平台 + 专业交易分析师团队，提供全/半托管服务。',
+      image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1000&auto=format&fit=crop',
       translations: {
-        en: { title: 'Hydration App', subtitle: 'Sync drinking curves and manage personalized hydration plans.' },
-        ja: { title: '飲水App', subtitle: '飲水カーブを同期し、パーソナライズされた飲水プランを管理。' },
+        en: { title: 'Power Trading Trusteeship', subtitle: 'Full/semi-trusteeship services powered by trading decision platform and professional analysts.' },
+        ja: { title: '電力取運用受託', subtitle: '電力取引支援意思決定プラットフォームとプロのアナリストチームによるフル/半受託サービス。' },
       },
       products: [
         {
-          name: '贝安星饮水App',
-          desc: '实时同步水杯饮水数据，AI智能提醒喝水，家长远程查看。',
-          image: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Smartphone%20screen%20showing%20a%20cute%20water%20drinking%20tracker%20app%20for%20kids%20with%20charts%20and%20rewards%2C%20UI%20mockup%2C%20clean%20white%20background&image_size=landscape_4_3',
+          name: '交易策略申报服务',
+          desc: '提供电力市场数据服务、交易策略申报、新能源气象预测、资源评估等服务。',
+          image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1000&auto=format&fit=crop',
           translations: {
-            en: { name: 'Bei\'anxing Hydration App', desc: 'Real-time sync with smart bottle, AI smart reminders, remote parent monitoring.' },
-            ja: { name: '贝安星飲水App', desc: 'スマート水杯とリアルタイム同期、AI賢い飲水リマインダー、保護者の遠隔確認。' },
+            en: { name: 'Trading Strategy Declaration', desc: 'Power market data services, trading strategy declaration, new energy weather forecast, and resource assessment.' },
+            ja: { name: '取引戦略申告サービス', desc: '電力市場データサービス、取引戦略申告、新エネ気象予測、資源評価など。' },
           },
         },
         {
-          name: '饮水数据云同步服务',
-          desc: '多设备数据同步，家长随时随地掌握孩子饮水情况。',
-          image: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Cloud%20sync%20illustration%20with%20smart%20water%20bottle%20and%20mobile%20app%20connected%20by%20soft%20glowing%20lines%2C%20minimal%20tech%20style&image_size=landscape_4_3',
+          name: '新能源电站托管',
+          desc: '为新能源电站、集团、售电公司提供参与电力交易的全/半托管服务。',
+          image: 'https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=1000&auto=format&fit=crop',
           translations: {
-            en: { name: 'Cloud Sync Service', desc: 'Multi-device data sync. Parents can check kids\' hydration anywhere, anytime.' },
-            ja: { name: '飲水データクラウド同期サービス', desc: 'マルチデバイスデータ同期、保護者はいつでもどこでも子どもの飲水状況を確認。' },
+            en: { name: 'New Energy Plant Trusteeship', desc: 'Full/semi-trusteeship services for new energy plants, groups, and electricity sales companies.' },
+            ja: { name: '新エネ発電所受託運用', desc: '新エネ発電所、グループ、電力販売会社向けのフル/半受託サービス。' },
           },
         },
       ],
     },
     {
-      title: '健康服务',
-      subtitle: '喝水任务与奖励机制，培养良好习惯。',
-      image: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Cheerful%20child%20drinking%20water%20from%20a%20smart%20water%20bottle%20in%20a%20bright%20modern%20living%20room%2C%20lifestyle%20photography%2C%20warm%20natural%20light&image_size=landscape_4_3',
+      title: '绿电绿证交易',
+      subtitle: '年成交 1000 万张绿证，年服务 400 余家用户，助力企业节能减排。',
+      image: 'https://images.unsplash.com/photo-1466611653911-95081537e5b7?q=80&w=1000&auto=format&fit=crop',
       translations: {
-        en: { title: 'Health Services', subtitle: 'Drinking tasks and reward mechanisms to build healthy habits.' },
-        ja: { title: '健康サービス', subtitle: '飲水タスクと報酬メカニズムで、良い習慣を育成。' },
+        en: { title: 'Green Electricity & Certificates', subtitle: '10 million green certificates traded annually, serving 400+ users, helping enterprises save energy and reduce emissions.' },
+        ja: { title: 'グリーン電力・グリーン証書取引', subtitle: '年間1000万枚のグリーン証書取引、400社以上のユーザーを支援。' },
       },
       products: [
         {
-          name: '个性化饮水计划',
-          desc: '根据孩子年龄、体重、季节定制专属饮水方案。',
-          image: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=A%20weekly%20water%20drinking%20schedule%20planner%20for%20kids%20with%20colorful%20stickers%2C%20flat%20lay%2C%20clean%20white%20background&image_size=landscape_4_3',
+          name: '绿电采购方案',
+          desc: '采用“证电合一”方式，让用户获得权威可信的绿色电力消费凭证。',
+          image: 'https://images.unsplash.com/photo-1466611653911-95081537e5b7?q=80&w=1000&auto=format&fit=crop',
           translations: {
-            en: { name: 'Personalized Hydration Plan', desc: 'Customized hydration plans based on age, weight, and season.' },
-            ja: { name: 'パーソナライズ飲水プラン', desc: '年齢、体重、季節に基づく専用飲水プランを提供。' },
+            en: { name: 'Green Electricity Procurement', desc: 'Using "certificate-electricity integration" to provide authoritative green power consumption credentials.' },
+            ja: { name: 'グリーン電力調達プラン', desc: '「証電一体」の方式で、権威あるグリーン電力消費証明を提供。' },
           },
         },
         {
-          name: '健康饮水指导',
-          desc: '儿童饮水健康科普内容，培养科学饮水习惯。',
-          image: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Friendly%20illustration%20of%20a%20child%20learning%20healthy%20water%20drinking%20habits%20with%20colorful%20infographics%2C%20clean%20style&image_size=landscape_4_3',
+          name: '绿证核定与抵扣',
+          desc: '帮助企业完成可再生能源消纳责任权重、能耗双控及碳排放抵扣。',
+          image: 'https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?q=80&w=1000&auto=format&fit=crop',
           translations: {
-            en: { name: 'Healthy Hydration Guidance', desc: 'Kids\' hydration health education content to build scientific drinking habits.' },
-            ja: { name: '健康飲水指導', desc: '子どもの飲水健康に関する啓発コンテンツ、科学的な飲水習慣を育成。' },
-          },
-        },
-        {
-          name: '喝水任务奖励系统',
-          desc: '完成每日喝水任务赢取徽章，激发孩子喝水兴趣。',
-          image: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Kids%20reward%20badges%20and%20stars%20for%20drinking%20water%20goals%2C%20colorful%20illustration%2C%20clean%20white%20background&image_size=landscape_4_3',
-          translations: {
-            en: { name: 'Drinking Task Rewards', desc: 'Earn badges by completing daily drinking tasks. Spark kids\' interest in drinking water.' },
-            ja: { name: '飲水タスク報酬システム', desc: '毎日の飲水タスクを完了してバッジを獲得、子どもの飲水への興味を刺激。' },
+            en: { name: 'Green Certificate Verification & Offset', desc: 'Help enterprises fulfill renewable energy consumption responsibilities and carbon emission offsets.' },
+            ja: { name: 'グリーン証書の査定と控除', desc: '再エネ消納責任、エネルギー消費統制、炭素排出量控除を支援。' },
           },
         },
       ],
     },
     {
-      title: '专利技术',
-      subtitle: '1项外观专利、2项实用新型专利、1份版权证书。',
-      image: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Close-up%20of%20patent%20certificates%20and%20innovative%20smart%20water%20bottle%20technology%20on%20a%20clean%20white%20desk%2C%20professional%20product%20photography&image_size=landscape_4_3',
+      title: '零碳工厂',
+      subtitle: '通过碳减排与碳抵消等措施实现 CO₂ 净零碳排放，享受政策补贴与税收优惠。',
+      image: 'https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?q=80&w=1000&auto=format&fit=crop',
       translations: {
-        en: { title: 'Patented Technology', subtitle: '1 design patent, 2 utility model patents, and 1 software copyright.' },
-        ja: { title: '特許技術', subtitle: '意匠特許1件、実用新案特許2件、ソフトウェア著作権1件。' },
+        en: { title: 'Zero-Carbon Factories', subtitle: 'Achieve net-zero CO₂ emissions through carbon reduction and offset measures, with policy subsidies and tax incentives.' },
+        ja: { title: 'ゼロカーボン工場', subtitle: '炭素削減・オフセット措置でCO₂ネットゼロを実現。政策補助と税優遇を享受。' },
       },
       products: [
         {
-          name: '外观设计专利证书',
-          desc: '智能水杯外观设计专利，保护产品独特造型。',
-          image: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Official%20looking%20industrial%20design%20patent%20certificate%20for%20a%20kids%20smart%20water%20bottle%2C%20professional%20document%20photography&image_size=landscape_4_3',
+          name: '产品碳足迹核算',
+          desc: '基于 ISO 14067 及 PAS 2050 / CBAM 的产品碳足迹核算及核查服务。',
+          image: 'https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?q=80&w=1000&auto=format&fit=crop',
           translations: {
-            en: { name: 'Design Patent Certificate', desc: 'Smart bottle design patent, protecting the unique product form.' },
-            ja: { name: '意匠特許証明書', desc: 'スマート水杯の意匠特許、製品の独自形状を保護。' },
+            en: { name: 'Product Carbon Footprint Accounting', desc: 'Carbon footprint accounting and verification based on ISO 14067 and PAS 2050 / CBAM.' },
+            ja: { name: '製品カーボンフットプリント算定', desc: 'ISO 14067及びPAS 2050/CBAMに基づく製品カーボンフットプリント算定・査定サービス。' },
           },
         },
         {
-          name: '实用新型专利证书',
-          desc: '2项实用新型专利，涵盖指纹识别与智能提醒核心技术。',
-          image: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Official%20looking%20utility%20model%20patent%20certificate%20for%20fingerprint%20lock%20water%20bottle%2C%20professional%20document%20photography&image_size=landscape_4_3',
+          name: '碳排放核算与 CBAM 申报',
+          desc: '基于 ISO 14064 及 GHG Protocol 的碳排放核算，协助完成欧盟 CBAM 申报。',
+          image: 'https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?q=80&w=1000&auto=format&fit=crop',
           translations: {
-            en: { name: 'Utility Model Patent Certificate', desc: '2 utility model patents, covering fingerprint recognition and smart reminder core tech.' },
-            ja: { name: '実用新案特許証明書', desc: '実用新案特許2件、指紋認識とスマートリマインダーのコア技術を包含。' },
+            en: { name: 'Carbon Accounting & CBAM Filing', desc: 'Carbon emission accounting based on ISO 14064 and GHG Protocol, assisting with EU CBAM filing.' },
+            ja: { name: '炭素排出算定とCBAM申告', desc: 'ISO 14064及びGHGプロトコルに基づく炭素排出算定、EU CBAM申告を支援。' },
+          },
+        },
+      ],
+    },
+    {
+      title: '虚拟电厂',
+      subtitle: '聚合分布式电源、储能、可调负荷，作为“正/负电厂”参与电网调峰填谷。',
+      image: 'https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1000&auto=format&fit=crop',
+      translations: {
+        en: { title: 'Virtual Power Plants', subtitle: 'Aggregate distributed power, storage, and adjustable loads to participate in grid peak shaving and valley filling.' },
+        ja: { title: '仮想発電所（VPP）', subtitle: '分散型電源、蓄電、調整可能負荷を集約し、ピークカット・バレーフィリングに参入。' },
+      },
+      products: [
+        {
+          name: '分布式资源聚合服务',
+          desc: '通过信息技术和软件系统，实现多种分布式资源的聚合和协同优化。',
+          image: 'https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1000&auto=format&fit=crop',
+          translations: {
+            en: { name: 'Distributed Resource Aggregation', desc: 'Aggregate and optimize distributed resources through IT and software systems.' },
+            ja: { name: '分散型資源集約サービス', desc: '情報技術とソフトウェアシステムを通じて、分散型資源の集約と協調最適化を実現。' },
           },
         },
         {
-          name: '软件著作权证书',
-          desc: '贝安星App软件著作权，保障配套软件知识产权。',
-          image: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Official%20software%20copyright%20certificate%20document%20for%20a%20kids%20drinking%20water%20app%2C%20professional%20document%20photography&image_size=landscape_4_3',
+          name: '调峰填谷收益方案',
+          desc: '提升规模化调节能力，优化用能配置，加入虚拟电厂获得收益。',
+          image: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=1000&auto=format&fit=crop',
           translations: {
-            en: { name: 'Software Copyright Certificate', desc: 'Bei\'anxing App software copyright, protecting companion software IP.' },
-            ja: { name: 'ソフトウェア著作権証明書', desc: '贝安星Appのソフトウェア著作権、付随ソフトウェアの知的財産権を保護。' },
+            en: { name: 'Peak Shaving Revenue Plan', desc: 'Improve large-scale regulation capability, optimize energy allocation, and gain revenue through VPP.' },
+            ja: { name: 'ピークカット・バレーフィリング収益プラン', desc: '規模化された調整能力を向上させ、エネルギー配置を最適化し、VPPで収益を獲得。' },
+          },
+        },
+      ],
+    },
+    {
+      title: '电力运维托管',
+      subtitle: 'AI 驱动，主动守护，覆盖 220kV 及以下输变配电等电力工程领域。',
+      image: 'https://images.unsplash.com/photo-1621905252507-b35492cc74b4?q=80&w=1000&auto=format&fit=crop',
+      translations: {
+        en: { title: 'Power O&M Management', subtitle: 'AI-driven proactive O&M, covering transmission, substation, and distribution systems up to 220kV.' },
+        ja: { title: '電力運用保守受託', subtitle: 'AI主導の予防的運用保守、220kV以下の送変配電分野をカバー。' },
+      },
+      products: [
+        {
+          name: '智能运维服务',
+          desc: '构建集中化、标准化、智能化的运维服务体系，超越传统“被动维修”。',
+          image: 'https://images.unsplash.com/photo-1621905252507-b35492cc74b4?q=80&w=1000&auto=format&fit=crop',
+          translations: {
+            en: { name: 'Intelligent O&M Services', desc: 'Build centralized, standardized, and intelligent O&M systems beyond traditional passive maintenance.' },
+            ja: { name: 'スマート運用保守サービス', desc: '集中化・標準化・スマート化された運用保守体系を構築。' },
+          },
+        },
+        {
+          name: '一站式电力托管运维',
+          desc: '包括供电流程协调、电力施工建设、光储充一体化、智能微网建设及运营。',
+          image: 'https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=1000&auto=format&fit=crop',
+          translations: {
+            en: { name: 'One-Stop Power Trusteeship', desc: 'Including power supply coordination, construction, PV-storage-charging integration, and smart microgrid operation.' },
+            ja: { name: 'ワンストップ電力受託運用保守', desc: '電力供給調整、施工建設、光蓄充一体化、スマートマイクログリッド運営など。' },
+          },
+        },
+      ],
+    },
+    {
+      title: '新能源投资运营',
+      subtitle: '专注清洁能源项目全生命周期投资、开发、建设、运营管理。',
+      image: 'https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=1000&auto=format&fit=crop',
+      translations: {
+        en: { title: 'New Energy Investment', subtitle: 'Focus on full lifecycle investment, development, construction, and operation of clean energy projects.' },
+        ja: { title: '新エネルギー投資運営', subtitle: 'クリーンエネルギープロジェクトのライフサイクル投資、開発、建設、運営管理に注力。' },
+      },
+      products: [
+        {
+          name: '山西大宁 100MW 光伏项目',
+          desc: '年发电量 2 亿千瓦时，已实现并网发电，属于能源转型与生态治理示范项目。',
+          image: 'https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=1000&auto=format&fit=crop',
+          translations: {
+            en: { name: 'Shanxi Daning 100MW PV Project', desc: 'Annual generation of 200 million kWh, grid-connected, a model project for energy transition and ecological governance.' },
+            ja: { name: '山西大寧100MW太陽光発電プロジェクト', desc: '年間発電量2億kWh、系統連系済み、エネルギー転型と生態治理のモデルプロジェクト。' },
+          },
+        },
+        {
+          name: '浙江台州临海经开区储能项目',
+          desc: '2.5MW / 10.2MWh 液冷储能项目，全年充电量 6622 MWh，可参与虚拟电厂调度。',
+          image: 'https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?q=80&w=1000&auto=format&fit=crop',
+          translations: {
+            en: { name: 'Taizhou Linhai Energy Storage Project', desc: '2.5MW / 10.2MWh liquid-cooled storage, 6622 MWh annual charging, participating in VPP dispatch.' },
+            ja: { name: '浙江台州臨海経開区蓄電プロジェクト', desc: '2.5MW/10.2MWh液冷蓄電、年間充電量6622MWh、VPP調度に参入可能。' },
+          },
+        },
+      ],
+    },
+    {
+      title: 'ESG 可持续发展',
+      subtitle: '践行 ESG 理念，构建可持续发展管理体系，回馈客户和社会。',
+      image: 'https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?q=80&w=1000&auto=format&fit=crop',
+      translations: {
+        en: { title: 'ESG & Sustainability', subtitle: 'Practice ESG principles, build a sustainable development management system, and give back to customers and society.' },
+        ja: { title: 'ESGと持続可能な発展', subtitle: 'ESG理念を実践し、持続可能な発展管理体制を構築、顧客と社会に貢献。' },
+      },
+      products: [
+        {
+          name: 'ESG 合规服务',
+          desc: '一站式 ESG 合规服务，帮助企业建立可持续发展管理体系。',
+          image: 'https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?q=80&w=1000&auto=format&fit=crop',
+          translations: {
+            en: { name: 'ESG Compliance Services', desc: 'One-stop ESG compliance services to help enterprises establish sustainable development management systems.' },
+            ja: { name: 'ESGコンプライアンスサービス', desc: 'ワンストップのESGコンプライアンスサービスで、持続可能な発展管理体制の構築を支援。' },
+          },
+        },
+        {
+          name: '企业社会责任报告',
+          desc: '协助企业编制 ESG 报告，响应联合国可持续发展目标。',
+          image: 'https://images.unsplash.com/photo-1551836022-d5d9e3b3c1a1?q=80&w=1000&auto=format&fit=crop',
+          translations: {
+            en: { name: 'CSR / ESG Reporting', desc: 'Assist enterprises in preparing ESG reports and responding to UN Sustainable Development Goals.' },
+            ja: { name: 'CSR/ESGレポート作成', desc: '企業のESGレポート作成を支援し、国連持続可能な開発目標に応える。' },
           },
         },
       ],
@@ -182,7 +271,7 @@ async function seedContent() {
       );
     }
   }
-  console.log(`已初始化 ${coreBusiness.length} 个核心业务及 ${coreBusiness.reduce((s, b) => s + b.products.length, 0)} 个产品（含中/英/日三语）`);
+  console.log(`已初始化 ${coreBusiness.length} 个核心业务及 ${coreBusiness.reduce((s, b) => s + b.products.length, 0)} 个服务（含中/英/日三语）`);
 
   // 首页横幅：覆盖 key='home' 的旧数据，写入翻译
   await pool.execute('DELETE FROM banners WHERE `key` = ?', ['home']);
@@ -190,20 +279,20 @@ async function seedContent() {
     'INSERT INTO banners (`key`, title, subtitle, image, cta_text, cta_link, translations, sort_order, is_active) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)',
     [
       'home',
-      '贝安星\n守护孩子健康饮水',
-      '专注于3-12岁儿童智能水杯领域，为家长提供安全、健康、有趣的饮水解决方案。传递关爱学生成长的品牌文化，增强情感连接。',
-      'https://images.unsplash.com/photo-1516972810927-80185027ca84?q=80&w=1200&auto=format&fit=crop',
+      '中能未来\n全国一级零碳综合能源服务商',
+      '践行绿色低碳发展，助力社会绿色转型。以"AI+能源"为生态，打造售电、绿电绿证、零碳工厂、电力运维托管、新能源投资运营等一站式零碳综合能源服务。',
+      'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=1200&auto=format&fit=crop',
       '进一步了解',
       '/about',
       JSON.stringify({
         en: {
-          title: "Bei'anxing\nGuarding Children's Healthy Hydration",
-          subtitle: 'Focusing on smart water bottles for children aged 3-12, providing parents with safe, healthy, and fun hydration solutions. Conveying brand culture of caring for student growth and strengthening emotional connections.',
+          title: 'ZNFUT\nNational First-Level Zero-Carbon Integrated Energy Service Provider',
+          subtitle: 'Practice green and low-carbon development, promote social green transformation. With "AI + Energy" as the ecosystem, we provide one-stop zero-carbon integrated energy services including electricity sales, green power & certificates, zero-carbon factories, power O&M, and new energy investment.',
           cta_text: 'Learn More',
         },
         ja: {
-          title: '贝安星\n子どもの健康な飲水を守る',
-          subtitle: '3-12歳児童向けスマート水杯に注力し、保護者に安全・健康・楽しい飲水ソリューションを提供。学生の成長を気遣うブランド文化を伝え、感情的つながりを強化。',
+          title: '中能未来\n全国一級ゼロカーボン総合エネルギーサービス企業',
+          subtitle: 'グリーン・ローカーボン発展を実践し、社会のグリーン転型を推進。「AI+エネルギー」をエコシステムとし、電力販売、グリーン電力・証書、ゼロカーボン工場、電力運用保守、新エネ投資運営などのワンストップサービスを提供。',
           cta_text: '詳しく見る',
         },
       }),
@@ -213,56 +302,56 @@ async function seedContent() {
   );
   console.log('已更新首页横幅（含中/英/日三语）');
 
-  // 页面横幅：产品、服务支持、品牌理念、关于我们、新闻中心
+  // 页面横幅：服务、服务支持、品牌理念、关于我们、新闻中心
   const pageBanners = [
     {
       key: 'products',
-      title: '产品',
-      subtitle: '探索贝安星全系列产品，为孩子的健康饮水保驾护航。',
-      image: 'https://images.unsplash.com/photo-1516972810927-80185027ca84?q=80&w=2000&auto=format&fit=crop',
+      title: '服务',
+      subtitle: '探索中能未来全系列零碳综合能源服务，为企业降本增效、绿色转型保驾护航。',
+      image: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=2000&auto=format&fit=crop',
       translations: {
-        en: { title: 'Products', subtitle: 'Explore the full range of BAYANSUN products, safeguarding your child\'s healthy hydration.' },
-        ja: { title: '製品', subtitle: 'ベイアンシンの全製品ラインナップを探索し、お子様の健康的な水分補給を守ります。' },
+        en: { title: 'Services', subtitle: 'Explore ZNFUT\'s full range of zero-carbon integrated energy services to reduce costs and enable green transformation.' },
+        ja: { title: 'サービス', subtitle: '中能未来のゼロカーボン総合エネルギーサービスを探索し、企業のコスト削減とグリーン転型を支援。' },
       },
     },
     {
       key: 'support',
       title: '服务支持',
-      subtitle: '全天候、全方位的专业服务，为您和孩子的健康饮水保驾护航。',
+      subtitle: '全天候、全方位的专业服务，为您企业的绿色转型发展保驾护航。',
       image: 'https://images.unsplash.com/photo-1521737852567-6949f3f9f2b5?q=80&w=2000&auto=format&fit=crop',
       translations: {
-        en: { title: 'Service & Support', subtitle: 'Comprehensive professional service, 24/7 safeguarding you and your child\'s healthy hydration.' },
-        ja: { title: 'サービス＆サポート', subtitle: '24時間365日、総合的なプロフェッショナルサービスで、お子様の健康的な水分補給を守ります。' },
+        en: { title: 'Service & Support', subtitle: 'Comprehensive professional service, 24/7 safeguarding your enterprise\'s green transformation and development.' },
+        ja: { title: 'サービス＆サポート', subtitle: '24時間365日、総合的なプロフェッショナルサービスで、企業のグリーン転型と発展を守ります。' },
       },
     },
     {
       key: 'sustainability',
       title: '品牌理念',
-      subtitle: '秉承"守护孩子健康饮水"的使命，我们致力于为每个家庭提供安全、健康、有趣的智能饮水解决方案。',
+      subtitle: '秉承"使绿色低碳发展成为我们的生活方式"的使命，携手清洁能源，共赢零碳未来。',
       image: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=2000&auto=format&fit=crop',
       translations: {
-        en: { title: 'Brand Philosophy', subtitle: 'Upholding the mission of "Guarding Children\'s Healthy Hydration," we are committed to providing every family with safe, healthy, and fun smart hydration solutions.' },
-        ja: { title: 'ブランド理念', subtitle: '「子どもの健康的な水分補給を守る」という使命に基づき、すべての家庭に安全・健康・楽しいスマート水分補給ソリューションを提供することに尽力しています。' },
+        en: { title: 'Brand Philosophy', subtitle: 'Upholding the mission of "Making green and low-carbon development our way of life," we join hands for clean energy and a win-win zero-carbon future.' },
+        ja: { title: 'ブランド理念', subtitle: '「グリーン・ローカーボン発展を私たちのライフスタイルにする」という使命のもと、クリーンエネルギーと携手しゼロカーボン未来を共に勝ち取る。' },
       },
     },
     {
       key: 'about',
-      title: '关于贝安星',
-      subtitle: '贝安星是一家专注于儿童智能水杯领域的创新科技品牌，致力于为全球家庭提供安全、健康、有趣的饮水解决方案。',
+      title: '关于中能未来',
+      subtitle: '中能未来是全国一级零碳综合能源服务商，服务国家"碳达峰、碳中和"双碳战略。',
       image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2000&auto=format&fit=crop',
       translations: {
-        en: { title: 'About BAYANSUN', subtitle: 'BAYANSUN is an innovative technology brand focused on smart water bottles for children, dedicated to providing safe, healthy, and fun hydration solutions for families worldwide.' },
-        ja: { title: 'ベイアンシンについて', subtitle: 'ベイアンシンは子ども向けスマート水筒に注力する革新的なテクノロジーブランドで、世界中の家庭に安全・健康・楽しい水分補給ソリューションを提供することに尽力しています。' },
+        en: { title: 'About ZNFUT', subtitle: 'ZNFUT is a national first-level zero-carbon integrated energy service provider, serving China\'s carbon peaking and carbon neutrality strategy.' },
+        ja: { title: '中能未来について', subtitle: '中能未来は全国一級ゼロカーボン総合エネルギーサービス企業であり、国家の「炭素ピークアウト・カーボンニュートラル」戦略に奉仕します。' },
       },
     },
     {
       key: 'news',
       title: '新闻中心',
-      subtitle: '关注贝安星资讯板块，一手掌握品牌最新动态，同步阅览学生健康安全行业前沿资讯。',
+      subtitle: '关注中能未来资讯板块，一手掌握品牌最新动态，同步阅览零碳能源行业前沿资讯。',
       image: 'https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?q=80&w=2000&auto=format&fit=crop',
       translations: {
-        en: { title: 'News Center', subtitle: 'Follow the Bei An Xing information section to stay up-to-date on the latest brand news and simultaneously access cutting-edge information in the student health and safety industry.' },
-        ja: { title: 'ニュースセンター', subtitle: 'ベイアンシンの情報セクションをフォローして、ブランドの最新動向をいち早く把握し、学生の健康安全業界の最先端情報を同時に閲覧しましょう。' },
+        en: { title: 'News Center', subtitle: 'Follow ZNFUT news to stay up-to-date on the latest brand updates and cutting-edge zero-carbon energy industry information.' },
+        ja: { title: 'ニュースセンター', subtitle: '中能未来の情報セクションをフォローし、ブランドの最新動向とゼロカーボンエネルギー業界の最先端情報を把握。' },
       },
     },
   ];
@@ -276,107 +365,107 @@ async function seedContent() {
   }
   console.log(`已初始化 ${pageBanners.length} 个页面横幅（含中/英/日三语）`);
 
-  // 新闻：6 条品牌对齐内容，覆盖公司动态/产品资讯/展会活动三类
+  // 新闻：6 条品牌对齐内容，覆盖公司动态/行业资讯/项目案例三类
   const news = [
     {
-      date: '2024-03-25',
-      category: '展会活动',
-      title: '贝安星亮相上海国际儿童用品博览会，新品指纹水杯引发关注',
-      desc: '贝安星携最新指纹识别智能水杯及配套App亮相上海国际儿童用品博览会，现场展示的指纹录入、App同步、健康奖励等功能吸引众多家长和经销商驻足，进一步巩固品牌行业地位。',
-      img: 'https://images.unsplash.com/photo-1531482615713-2afd69097998?q=80&w=1000&auto=format&fit=crop',
-      translations: {
-        en: {
-          title: "Bei'anxing Shines at Shanghai International Children's Products Expo, New Fingerprint Bottle Draws Attention",
-          desc: "Bei'anxing presented its latest fingerprint-recognized smart water bottle and companion app at the Shanghai International Children's Products Expo. The on-site demonstrations of fingerprint enrollment, app sync, and health reward features attracted many parents and distributors, further consolidating the brand's industry position.",
-        },
-        ja: {
-          title: '贝安星が上海国際子供用品博覧会に出展、新商品の指紋水杯が注目を集める',
-          desc: '贝安星は最新の指紋認識スマート水杯と付随Appを上海国際子供用品博覧会に出展。会場での指紋登録、App同期、健康報酬などのデモンストレーションが多くの保護者や代理店の注目を集め、ブランドの業界地位をさらに強固にした。',
-        },
-      },
-    },
-    {
-      date: '2024-03-20',
+      date: '2025-06-20',
       category: '公司动态',
-      title: '贝安星完成核心专利布局，构建儿童智能水杯技术壁垒',
-      desc: '贝安星已成功获得1项外观专利、2项实用新型专利及1份版权证书，构建起涵盖指纹识别、智能提醒、App同步的核心技术壁垒，为品牌全球化发展奠定坚实基础。',
-      img: 'https://images.unsplash.com/photo-1516972810927-80185027ca84?q=80&w=1000&auto=format&fit=crop',
+      title: '中能未来年成交绿证突破千万张，助力400余家企业绿色转型',
+      desc: '中能未来绿电绿证交易平台年成交绿证突破1000万张，累计服务400余家用户，帮助企业完成可再生能源消纳责任权重指标、抵扣碳排放，提升产品国际竞争力。',
+      img: 'https://images.unsplash.com/photo-1466611653911-95081537e5b7?q=80&w=1000&auto=format&fit=crop',
       translations: {
         en: {
-          title: "Bei'anxing Completes Core Patent Layout, Building Technical Barriers for Kids' Smart Water Bottles",
-          desc: "Bei'anxing has successfully obtained 1 design patent, 2 utility model patents, and 1 software copyright, building core technical barriers covering fingerprint recognition, smart reminders, and app sync — laying a solid foundation for the brand's global expansion.",
+          title: 'ZNFUT Annual Green Certificate Trading Exceeds 10 Million, Helping 400+ Enterprises Transform',
+          desc: 'ZNFUT\'s green electricity and certificate trading platform has traded over 10 million green certificates annually, serving 400+ users and helping enterprises fulfill renewable energy consumption responsibilities, offset carbon emissions, and enhance international competitiveness.',
         },
         ja: {
-          title: '贝安星がコア特許配置を完了、子ども用スマート水杯の技術的障壁を構築',
-          desc: '贝安星は意匠特許1件、実用新案特許2件、ソフトウェア著作権1件の取得に成功し、指紋認識、スマートリマインダー、App同期を含むコア技術障壁を構築、ブランドのグローバル展開の強固な基盤を築いた。',
+          title: '中能未来、年間グリーン証書取引が1000万枚を突破、400社以上のグリーン転型を支援',
+          desc: '中能未来のグリーン電力・証書取引プラットフォームは年間1000万枚を突破し、400社以上のユーザーを支援。再エネ消納責任の達成、炭素排出量の控除、国際競争力の向上を支援。',
         },
       },
     },
     {
-      date: '2024-03-08',
-      category: '产品资讯',
-      title: '贝安星Pro指纹智能水杯上市，搭载儿童指纹识别与App同步功能',
-      desc: '全新贝安星Pro智能水杯正式上市，搭载专为儿童优化的指纹识别模组，支持10组指纹录入，配合贝安星App实时同步饮水数据，让家长随时随地掌握孩子饮水情况。',
-      img: 'https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?q=80&w=1000&auto=format&fit=crop',
-      translations: {
-        en: {
-          title: "Bei'anxing Pro Fingerprint Smart Bottle Launched, with Kids Fingerprint Recognition and App Sync",
-          desc: "The new Bei'anxing Pro smart water bottle is officially launched, featuring a fingerprint recognition module optimized for children with support for 10 fingerprint enrollments. Paired with the Bei'anxing App, it syncs drinking data in real time so parents can monitor their child's hydration anywhere.",
-        },
-        ja: {
-          title: '贝安星Pro指紋認識スマート水杯が発売、子ども指紋認識とApp同期機能を搭載',
-          desc: '新型贝安星Proスマート水杯が正式に発売。子ども向けに最適化された指紋認識モジュールを搭載し、10組の指紋登録に対応。贝安星Appと連携して飲水データをリアルタイム同期し、保護者はいつでもどこでも子どもの飲水状況を把握可能。',
-        },
-      },
-    },
-    {
-      date: '2024-02-20',
-      category: '产品资讯',
-      title: '贝安星App 3.0升级，新增AI个性化饮水建议与家长周报',
-      desc: '贝安星App 3.0版本正式上线，新增基于年龄、体重、季节的AI个性化饮水建议，每周自动生成家长周报，让家长科学了解孩子的饮水习惯。',
-      img: 'https://images.unsplash.com/photo-1556761175-5973dc0f32e7?q=80&w=1000&auto=format&fit=crop',
-      translations: {
-        en: {
-          title: "Bei'anxing App 3.0 Upgraded: AI Personalized Hydration Suggestions and Weekly Parent Reports",
-          desc: "Bei'anxing App 3.0 is officially live, adding AI personalized hydration suggestions based on age, weight, and season. It auto-generates weekly parent reports so parents can scientifically understand their child's drinking habits.",
-        },
-        ja: {
-          title: '贝安星App 3.0をアップグレード、AIパーソナライズ飲水提案と保護者向け週次レポートを追加',
-          desc: '贝安星App 3.0が正式にリリース。年齢、体重、季節に基づくAIパーソナライズ飲水提案を追加し、毎週保護者向けレポートを自動生成、保護者は子どもの飲水習慣を科学的に把握可能。',
-        },
-      },
-    },
-    {
-      date: '2024-02-15',
+      date: '2025-05-15',
       category: '公司动态',
-      title: '贝安星品牌战略升级，聚焦"3-12岁儿童智能水杯专家"定位',
-      desc: '围绕3-12岁儿童饮水健康场景，贝安星完成品牌战略升级，明确"指纹识别+智能提醒+健康服务"三位一体产品矩阵，致力于成为学生指纹水杯品类代名词。',
-      img: 'https://images.unsplash.com/photo-1551836022-d5d9e3b3c1a1?q=80&w=1000&auto=format&fit=crop',
+      title: '中能未来电力交易团队累计交易电量突破2300亿千瓦时',
+      desc: '中能未来电力交易团队已帮助1万用户累计交易300亿千瓦时电量，为企业节省电费3亿元；帮助100家电厂累计交易2000亿千瓦时，增值创收10亿元。',
+      img: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1000&auto=format&fit=crop',
       translations: {
         en: {
-          title: "Bei'anxing Brand Strategy Upgraded, Focusing on '3-12 Years Smart Bottle Expert' Positioning",
-          desc: "Centered on the 3-12 children's hydration scenario, Bei'anxing has completed a brand strategy upgrade, defining a three-in-one product matrix of 'fingerprint recognition + smart reminders + health services,' aiming to become the synonym for student fingerprint water bottles.",
+          title: 'ZNFUT Power Trading Team Cumulative Trading Volume Exceeds 230 Billion kWh',
+          desc: 'ZNFUT\'s power trading team has helped 10,000 users trade 30 billion kWh, saving 300 million yuan in electricity costs; and helped 100 power plants trade 200 billion kWh, creating 1 billion yuan in value.',
         },
         ja: {
-          title: '贝安星ブランド戦略をアップグレード、「3-12歳キッズスマート水杯の専門家」に注力',
-          desc: '3-12歳児童の飲水健康シーンを中心に、贝安星はブランド戦略のアップグレードを完了。「指紋認識+スマートリマインダー+健康サービス」の三位一体製品マトリクスを明確化し、学生指紋水杯カテゴリーの代名詞となることを目指す。',
+          title: '中能未来電力取引チーム、累計取引電力量が2300億kWhを突破',
+          desc: '中能未来電力取引チームは1万以上のユーザーに累計300億kWhの取引を支援し、3億元の電気代削減を実現。100の発電所に累計2000億kWhの取引を支援し、10億元の付加価値を創出。',
         },
       },
     },
     {
-      date: '2024-01-10',
-      category: '公司动态',
-      title: '贝安星启动海外布局计划，专利先行拓展全球市场',
-      desc: '通过"专利先行、区域定制、国际合作"三大策略，贝安星将优质的儿童智能水杯产品推向全球市场，目标2年内海外市场覆盖10个国家，市占率超20%。',
+      date: '2025-04-08',
+      category: '项目案例',
+      title: '山西大宁100MW光伏项目实现并网发电',
+      desc: '位于临汾市大宁县的100MW光伏项目年发电量2亿千瓦时，已实现并网发电，成为能源转型与生态治理示范项目。',
+      img: 'https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=1000&auto=format&fit=crop',
+      translations: {
+        en: {
+          title: 'Shanxi Daning 100MW PV Project Achieves Grid Connection',
+          desc: 'The 100MW PV project located in Daning County, Linfen City, generates 200 million kWh annually and has achieved grid connection, becoming a model project for energy transition and ecological governance.',
+        },
+        ja: {
+          title: '山西大寧100MW太陽光発電プロジェクトが系統連系を達成',
+          desc: '臨汾市大寧県にある100MW太陽光発電プロジェクトは年間発電量2億kWhで、系統連系を達成し、エネルギー転型と生態治理のモデルプロジェクトとなった。',
+        },
+      },
+    },
+    {
+      date: '2025-03-22',
+      category: '行业资讯',
+      title: '全国统一电力市场建设加速，售电业务迎来新机遇',
+      desc: '随着全国统一电力市场建设推进，电力生产组织方式由计划全面转向市场，中能未来将持续以智慧清洁能源降低客户用电成本，助力客户降本增效。',
       img: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=1000&auto=format&fit=crop',
       translations: {
         en: {
-          title: "Bei'anxing Launches Overseas Expansion Plan, Patents First to Enter Global Markets",
-          desc: "Through three strategies — 'patents first, regional customization, international cooperation' — Bei'anxing is bringing high-quality children's smart water bottle products to global markets, targeting coverage in 10 countries within 2 years and over 20% market share.",
+          title: 'National Unified Power Market Accelerates, Electricity Sales Business Welcomes New Opportunities',
+          desc: 'As the national unified power market advances, power production organization shifts from planning to market. ZNFUT will continue to reduce customer electricity costs with smart clean energy.',
         },
         ja: {
-          title: '贝安星が海外展開計画を起動、特許先行でグローバル市場へ',
-          desc: '「特許先行、地域別カスタマイズ、国際協力」の3つの戦略を通じて、贝安星は高品質な子ども用スマート水杯製品をグローバル市場に展開。2年以内に10カ国へ拡大し、市場シェア20%以上を目指す。',
+          title: '全国统一電力市場の構築が加速、電力販売事業に新たな機会',
+          desc: '全国统一電力市場の構築が進む中、電力生産の組織方式は計画から市場へ移行。中能未来はスマートクリーンエネルギーで顧客の電気代削減を継続支援。',
+        },
+      },
+    },
+    {
+      date: '2025-02-18',
+      category: '公司动态',
+      title: '中能未来启动零碳工厂服务，助力企业碳中和',
+      desc: '中能未来推出零碳工厂一站式解决方案，涵盖ESG合规、碳足迹核算、碳排放核查及CBAM申报等服务，帮助企业实现CO₂净零排放。',
+      img: 'https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?q=80&w=1000&auto=format&fit=crop',
+      translations: {
+        en: {
+          title: 'ZNFUT Launches Zero-Carbon Factory Services to Help Enterprises Achieve Carbon Neutrality',
+          desc: 'ZNFUT introduces one-stop zero-carbon factory solutions, covering ESG compliance, carbon footprint accounting, carbon emission verification, and CBAM filing to help enterprises achieve net-zero CO₂ emissions.',
+        },
+        ja: {
+          title: '中能未来、ゼロカーボン工場サービスを開始し企業のカーボンニュートラル支援',
+          desc: '中能未来はゼロカーボン工場のワンストップソリューションを提供。ESGコンプライアンス、カーボンフットプリント算定、炭素排出査定、CBAM申告などで企業のCO₂ネットゼロを支援。',
+        },
+      },
+    },
+    {
+      date: '2025-01-10',
+      category: '项目案例',
+      title: '浙江台州临海经开区液冷储能项目投入运营',
+      desc: '2.5MW/10.2MWh液冷储能项目全年充电量6622MWh、放电量5811MWh，依托峰谷价差盈利，同时可参与虚拟电厂调度，成为工商业储能标杆示范项目。',
+      img: 'https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?q=80&w=1000&auto=format&fit=crop',
+      translations: {
+        en: {
+          title: 'Taizhou Linhai Economic Zone Liquid-Cooled Energy Storage Project Put into Operation',
+          desc: 'The 2.5MW/10.2MWh liquid-cooled energy storage project has 6622 MWh annual charging and 5811 MWh discharging, profiting from peak-valley price differences and participating in VPP dispatch.',
+        },
+        ja: {
+          title: '浙江台州臨海経開区液冷蓄電プロジェクトが運営開始',
+          desc: '2.5MW/10.2MWh液冷蓄電プロジェクトは年間充電量6622MWh、放電量5811MWhで、ピーク・オフピーク価格差で収益を上げ、VPP調度に参入可能。',
         },
       },
     },
@@ -392,38 +481,54 @@ async function seedContent() {
   }
   console.log(`已初始化 ${news.length} 条品牌对齐新闻（含中/英/日三语）`);
 
-  // 发展历程：4 个里程碑节点（中/英/日三语）
+  // 发展历程：6 个里程碑节点（中/英/日三语）
   const milestones = [
     {
-      year: '2020',
-      text: '贝安星品牌正式成立，专注儿童智能水杯领域。',
+      year: '成立初期',
+      text: '洞察电力交易与零碳能源市场痛点，确立品牌定位为“中能未来”，专注一站式零碳综合能源服务。',
       translations: {
-        en: { text: 'Bei\'anxing brand officially established, focusing on the children\'s smart water bottle field.' },
-        ja: { text: '贝安星ブランドが正式に設立、子ども用スマート水杯分野に注力。' },
+        en: { text: 'Identified pain points in power trading and zero-carbon energy markets, established ZNFUT as a one-stop zero-carbon integrated energy service provider.' },
+        ja: { text: '電力取引とゼロカーボンエネルギー市場の課題を把握し、「中能未来」としてワンストップのゼロカーボン総合エネルギーサービスを提供することを定位。' },
       },
     },
     {
-      year: '2021',
-      text: '首款指纹识别智能水杯研发成功并上市。',
+      year: '业务拓展',
+      text: '创新打造售电业务、绿电绿证供应、零碳工厂、ESG服务、电力运维托管、新能源投资运营等六大业务板块。',
       translations: {
-        en: { text: 'First fingerprint recognition smart water bottle successfully developed and launched.' },
-        ja: { text: '初の指紋認識スマート水杯の開発に成功し、発売開始。' },
+        en: { text: 'Innovatively built six major business segments: electricity sales, green power & certificates, zero-carbon factories, ESG services, power O&M trusteeship, and new energy investment.' },
+        ja: { text: '電力販売、グリーン電力・証書供給、ゼロカーボン工場、ESGサービス、電力運用保守受託、新エネ投資運営の6大事業分野を構築。' },
       },
     },
     {
-      year: '2022',
-      text: '获得1项外观专利、2项实用新型专利及1份版权证书。',
+      year: '规模领先',
+      text: '服务用户突破1万家，累计交易电量超300亿千瓦时，为企业节省电费3亿元；服务电厂100家，增值创收10亿元。',
       translations: {
-        en: { text: 'Obtained 1 design patent, 2 utility model patents, and 1 software copyright.' },
-        ja: { text: '意匠特許1件、実用新案特許2件、ソフトウェア著作権1件を取得。' },
+        en: { text: 'Served over 10,000 users, traded over 30 billion kWh, saved 300 million yuan for enterprises; served 100 power plants and created 1 billion yuan in value.' },
+        ja: { text: 'サービスユーザーが1万家を突破、累計取引電力量300億kWh超、企業の電気代削減3億元。100の発電所を支援し、10億元の付加価値を創出。' },
       },
     },
     {
-      year: '2023',
-      text: '启动海外布局计划，拓展全球市场。',
+      year: '全国布局',
+      text: '立足华东，设立上海总部、杭州总部及西北、江苏分公司，面向全国布局零碳综合能源服务网络。',
       translations: {
-        en: { text: 'Launched overseas expansion plan to expand into global markets.' },
-        ja: { text: '海外展開計画を起動し、グローバル市場へ本格展開。' },
+        en: { text: 'Established Shanghai headquarters, Hangzhou headquarters, and Northwest & Jiangsu branches, building a nationwide zero-carbon integrated energy service network.' },
+        ja: { text: '華東を拠点に、上海本部、杭州本部、西北・江蘇支社を設立し、全国展開のゼロカーボン総合エネルギーサービスネットワークを構築。' },
+      },
+    },
+    {
+      year: '技术创新',
+      text: '构建集中化、标准化、智能化的电力运维服务体系，打造“AI+能源”驱动的电力交易辅助决策平台。',
+      translations: {
+        en: { text: 'Built centralized, standardized, and intelligent power O&M service systems, and developed an "AI + Energy" driven power trading decision support platform.' },
+        ja: { text: '集中化・標準化・スマート化された電力運用保守サービス体系を構築し、「AI+エネルギー」駆動の電力取引支援意思決定プラットフォームを打造。' },
+      },
+    },
+    {
+      year: '零碳未来',
+      text: '持续服务国家“双碳”战略，携手清洁能源，共赢零碳未来，让绿色成为客户高质量发展的底色。',
+      translations: {
+        en: { text: 'Continue serving China\'s dual-carbon strategy, join hands for clean energy, win a zero-carbon future together, and make green the foundation of high-quality customer development.' },
+        ja: { text: '国家の「双炭素」戦略に継続奉仕し、クリーンエネルギーと携手してゼロカーボン未来を共に勝ち取り、グリーンを顧客の質の高い発展の基盤とする。' },
       },
     },
   ];

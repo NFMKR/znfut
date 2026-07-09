@@ -34,7 +34,7 @@ export default function Login() {
       >
         <div className="mb-10">
           <h1 className="text-2xl font-medium text-gray-900 tracking-tight mb-3">后台登录</h1>
-          <p className="text-sm text-gray-500 font-light">贝安星内容管理系统</p>
+          <p className="text-sm text-gray-500 font-light">中能未来内容管理系统</p>
         </div>
 
         {error && (

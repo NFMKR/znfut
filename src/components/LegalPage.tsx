@@ -53,8 +53,8 @@ export function LegalPage() {
           <div className="mt-20 pt-10 border-t border-gray-100">
             <p className="text-gray-500 text-[13px] font-light leading-relaxed">
               {t('legal.contactPrefix')}{' '}
-              <a href="mailto:info@bayanxun.com" className="text-gray-900 underline underline-offset-4">
-                info@bayanxun.com
+              <a href="mailto:znfut@znfut.com" className="text-gray-900 underline underline-offset-4">
+                znfut@znfut.com
               </a>
               {t('legal.contactSuffix')}
             </p>

@@ -6,39 +6,39 @@ import { useTranslation } from 'react-i18next';
 const NEWS_LIST = [
   {
     id: 1,
-    date: '2024-01-15',
-    category: '公司新闻',
-    title: '贝安星专利布局完成，为全球化发展奠定基础',
-    desc: '已成功获得1项外观专利、2项实用新型专利及1份版权证书，为全球化发展奠定坚实基础。专利先行策略将助力品牌在国际市场建立竞争壁垒。',
-    img: 'https://images.unsplash.com/photo-1516972810927-80185027ca84?q=80&w=1000&auto=format&fit=crop'
+    date: '2026-06-30',
+    category: '公司动态',
+    title: '中能未来年成交绿证突破1000万张',
+    desc: '绿电绿证交易业务持续放量，年服务400余家用户，助力企业完成可再生能源消纳与碳排放抵扣，提升产品国际竞争力。',
+    img: 'https://images.unsplash.com/photo-1466611653911-95081537e5b7?q=80&w=1000&auto=format&fit=crop'
   },
   {
     id: 2,
-    date: '2024-01-10',
-    category: '公司新闻',
-    title: '贝安星启动海外布局计划，拓展全球市场',
-    desc: '通过专利先行、区域定制和国际合作三大策略，将优质的儿童智能水杯产品推向全球市场，致力于成为全球未成年产品的知名品牌。',
-    img: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=1000&auto=format&fit=crop'
+    date: '2026-06-15',
+    category: '项目案例',
+    title: '中能未来山西大宁100MW光伏项目并网发电',
+    desc: '项目位于临汾市大宁县，年发电量2亿千瓦时，已成为能源转型与生态治理的示范样板，实现经济效益与环境效益双赢。',
+    img: 'https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=1000&auto=format&fit=crop'
   },
   {
     id: 3,
-    date: '2024-01-05',
-    category: '产品资讯',
-    title: '新品发布：食品级材质认证智能水杯上市',
-    desc: '推出具备食品级材质认证的新型号水杯，采用Tritan材质适合夏季使用，满足不同地区用户对安全材质的严格要求，让家长更放心。',
-    img: 'https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?q=80&w=1000&auto=format&fit=crop'
+    date: '2026-05-28',
+    category: '项目案例',
+    title: '电力交易托管助力制造企业年省电费300万元',
+    desc: '全流程售电代理服务帮助企业降低用电成本15%，实现零偏差考核与100%续约率，建立长期稳定的合作关系。',
+    img: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1000&auto=format&fit=crop'
   },
   {
     id: 4,
-    date: '2023-12-28',
-    category: '展会活动',
-    title: '精彩亮相上海国际儿童用品博览会',
-    desc: '贝安星携指纹识别智能水杯及配套App参展，吸引众多家长和经销商关注，进一步提升品牌知名度和市场影响力。',
-    img: 'https://images.unsplash.com/photo-1531482615713-2afd69097998?q=80&w=1000&auto=format&fit=crop'
+    date: '2026-05-10',
+    category: '行业资讯',
+    title: '全国统一电力市场建设提速，售电业务迎来新机遇',
+    desc: '随着电力生产组织方式全面转向市场，用户可自主选择售电公司购电，中能未来以专业服务助力客户降本增效、绿色转型。',
+    img: 'https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?q=80&w=1000&auto=format&fit=crop'
   }
 ];
 
-const CATEGORY_VALUES = ['全部新闻', '公司动态', '产品资讯', '展会活动'];
+const CATEGORY_VALUES = ['全部新闻', '公司动态', '行业资讯', '项目案例'];
 
 interface NewsItem {
   id: number;

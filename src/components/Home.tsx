@@ -17,17 +17,17 @@ interface Banner {
 
 const DEFAULT_BANNERS: Banner[] = [
   {
-    title: '守护孩子\n健康饮水',
-    subtitle: '贝安星，专注于3-12岁儿童智能水杯领域，让每一次喝水都充满安全与快乐。',
-    image: 'https://images.unsplash.com/photo-1516972810927-80185027ca84?q=80&w=2940&auto=format&fit=crop',
-    cta_text: '探索产品',
-    cta_link: '/products',
+    title: '中能未来\n全国一级零碳综合能源服务商',
+    subtitle: '践行绿色低碳发展，助力社会绿色转型。以“AI + 能源”为生态，打造一站式零碳综合能源服务。',
+    image: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=2000&auto=format&fit=crop',
+    cta_text: '进一步了解',
+    cta_link: '/about',
   },
 ];
 
 function CtaButton({ link, text }: { link: string; text: string }) {
-  const label = text || '探索产品';
-  const to = link || '/products';
+  const label = text || '进一步了解';
+  const to = link || '/about';
 
   if (to.startsWith('/')) {
     return (
@@ -109,7 +109,7 @@ export function MainBanner() {
           >
             <div className="flex items-center gap-3 mb-8">
               <div className="w-8 h-[1px] bg-white/60"></div>
-              <span className="text-white/80 text-[11px] font-medium tracking-[0.3em] uppercase">Safe Drinking For Kids</span>
+              <span className="text-white/80 text-[11px] font-medium tracking-[0.3em] uppercase">Zero-Carbon Energy Services</span>
             </div>
             <h1 className="text-5xl md:text-6xl lg:text-[80px] font-medium text-white leading-[1.05] tracking-tight mb-8 whitespace-pre-line">
               {banner.title}

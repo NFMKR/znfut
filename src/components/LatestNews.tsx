@@ -6,22 +6,22 @@ import { useTranslation } from 'react-i18next';
 
 const NEWS = [
   {
-    date: '2024-01-15',
-    title: '贝安星专利布局完成，为全球化发展奠定基础',
-    desc: '已成功获得1项外观专利、2项实用新型专利及1份版权证书，为全球化发展奠定坚实基础。',
-    img: 'https://images.unsplash.com/photo-1516972810927-80185027ca84?q=80&w=1000&auto=format&fit=crop'
+    date: '2026-06-30',
+    title: '中能未来年成交绿证突破1000万张',
+    desc: '绿电绿证交易业务持续放量，年服务400余家用户，助力企业完成可再生能源消纳与碳排放抵扣。',
+    img: 'https://images.unsplash.com/photo-1466611653911-95081537e5b7?q=80&w=1000&auto=format&fit=crop'
   },
   {
-    date: '2024-01-10',
-    title: '贝安星启动海外布局计划，拓展全球市场',
-    desc: '通过区域定制和国际合作策略，将优质的儿童智能水杯产品推向全球市场。',
-    img: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=1000&auto=format&fit=crop'
+    date: '2026-06-15',
+    title: '中能未来山西大宁100MW光伏项目并网发电',
+    desc: '项目位于临汾市大宁县，年发电量2亿千瓦时，已成为能源转型与生态治理的示范样板。',
+    img: 'https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=1000&auto=format&fit=crop'
   },
   {
-    date: '2024-01-05',
-    title: '新品发布：食品级材质认证智能水杯上市',
-    desc: '推出具备食品级材质认证的新型号水杯，满足不同地区用户对安全材质的严格要求。',
-    img: 'https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?q=80&w=1000&auto=format&fit=crop'
+    date: '2026-05-28',
+    title: '中能未来电力交易托管助力制造企业年省电费300万元',
+    desc: '全流程售电代理服务帮助企业降低用电成本15%，实现零偏差考核与100%续约率。',
+    img: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1000&auto=format&fit=crop'
   }
 ];
 

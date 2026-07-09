@@ -95,8 +95,8 @@ export function SustainabilityPage() {
           <div className="flex-1 w-full">
             <div className="relative aspect-[4/3] bg-gray-100 overflow-hidden">
               <img
-                src="https://images.unsplash.com/photo-1516972810927-80185027ca84?q=80&w=1000&auto=format&fit=crop"
-                alt="Children drinking"
+                src="https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?q=80&w=1000&auto=format&fit=crop"
+                alt="零碳能源与可持续发展"
                 className="w-full h-full object-cover"
               />
             </div>

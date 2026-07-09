@@ -42,7 +42,7 @@ export default function Layout() {
               to="/"
               className="text-lg font-medium text-gray-900 tracking-tight hover:text-brand transition-colors"
             >
-              贝安星后台
+              中能未来后台
             </Link>
             <nav className="hidden md:flex items-center gap-8">
               {nav.map((item) => (

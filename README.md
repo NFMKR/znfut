@@ -14,30 +14,30 @@
 - 后台页面： admin/src/pages/
 - 前台数据 Hook： src/hooks/useApiData.ts
 - PM2 配置： ecosystem.config.cjs
-数据库已按你最新提供的信息配置在 backend/.env 中（website10admin / r6pNfxfB5fAJW82x）。
+数据库已按你最新提供的信息配置在 backend/.env 中（zhongnengweilai / mYpEyPB5ZZ4rfBwW）。
 
 ## 快速启动
 1. 安装依赖（已执行过）：
 2. 初始化数据库并写入默认数据：
 3. 本地开发运行：
 ```
-# 终端 1：前台官网
-npm run dev
+# 终端 1：前台官网（http://localhost:6014）
+npm run dev
 
-# 终端 2：后端 API
-npm run dev:backend
+# 终端 2：后端 API（http://localhost:6015）
+npm run dev:backend
 
-# 终端 3：后台管理，打开 http://localhost:5173/admin/
-npm run dev:admin
+# 终端 3：后台管理（http://localhost:6016/admin/）
+npm run dev:admin
 ```
 4. 生产构建并用 PM2 启动：
 ```
-npm run build          # 前台 -> backend/public
-npm run build:admin    # 后台 -> backend/admin
-npm run pm2:start      # 需要先全局安装 pm2：npm i -g pm2
+npm run build          # 前台 -> backend/public
+npm run build:admin    # 后台 -> backend/admin
+npm run pm2:start      # 需要先全局安装 pm2：npm i -g pm2
 ```
 ## 后台登录
-- 地址： http://localhost:3001/admin （生产）或 http://localhost:5173/admin （开发）
+- 地址： http://localhost:6015/admin （生产）或 http://localhost:6016/admin （开发）
 - 默认账号： admin / admin123
 - 登录后可在左侧菜单管理：横幅、产品分类、产品、新闻、发展历程。
 ## 已实现的功能

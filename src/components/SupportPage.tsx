@@ -179,7 +179,7 @@ export function SupportPage() {
                 </div>
                 <div>
                   <div className="font-medium text-gray-900 mb-2">{t('support.emailSupport')}</div>
-                  <div className="text-gray-500 text-[14px] font-light">service@bayanxun.com</div>
+                  <div className="text-gray-500 text-[14px] font-light">znfut@znfut.com</div>
                 </div>
               </div>
               <div className="w-full h-[1px] bg-gray-100"></div>

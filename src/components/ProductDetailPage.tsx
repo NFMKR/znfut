@@ -17,10 +17,10 @@ interface Product {
 
 const FALLBACK_PRODUCT: Product = {
   id: 0,
-  category: '智能水杯',
-  name: '儿童指纹智能水杯 Pro',
-  desc: '配备指纹识别功能，安全卫生，防止拿错。专为 3-12 岁儿童设计的智能水杯，让家长更放心。',
-  image: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=A%20premium%20kids%20smart%20water%20bottle%20with%20fingerprint%20lock%20and%20LED%20display%2C%20product%20photography%2C%20clean%20white%20background&image_size=landscape_4_3',
+  category: '售电业务',
+  name: '全流程售电代理服务',
+  desc: '为企业提供用电分析、交易策略制定、交易执行、结算对账等全流程售电代理服务，以智慧清洁能源降低客户用电成本，助力客户降本增效、实现绿色低碳可持续发展。',
+  image: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=1000&auto=format&fit=crop',
   sort_order: 0,
 };
 

@@ -22,34 +22,44 @@ interface Product {
 
 const DEFAULT_CATEGORIES: Category[] = [
   {
-    title: '智能水杯',
-    desc: '指纹识别智能水杯，安全卫生，防止拿错。',
-    img: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=A%20colorful%20kids%20smart%20water%20bottle%20with%20fingerprint%20recognition%20lock%20on%20a%20clean%20white%20background%2C%20product%20photography%2C%20soft%20studio%20lighting%2C%20high%20detail&image_size=landscape_4_3',
+    title: '售电业务',
+    desc: '深耕电力交易市场，为用户提供全流程售电代理服务，降低用电成本。',
+    img: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=1000&auto=format&fit=crop',
   },
   {
-    title: '饮水App',
-    desc: '同步饮水曲线，个性化饮水计划管理。',
-    img: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Flat%20lay%20of%20a%20smartphone%20showing%20a%20water%20drinking%20tracking%20app%20next%20to%20a%20colorful%20kids%20smart%20water%20bottle%2C%20clean%20minimal%20white%20background%2C%20soft%20studio%20lighting%2C%20product%20photography&image_size=landscape_4_3',
+    title: '绿电绿证',
+    desc: '“证电合一”绿电交易与绿色电力证书服务，助力企业绿色转型。',
+    img: 'https://images.unsplash.com/photo-1466611653911-95081537e5b7?q=80&w=1000&auto=format&fit=crop',
   },
   {
-    title: '健康服务',
-    desc: '喝水任务与奖励机制，培养良好习惯。',
-    img: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Cheerful%20child%20drinking%20water%20from%20a%20smart%20water%20bottle%20in%20a%20bright%20modern%20living%20room%2C%20lifestyle%20photography%2C%20warm%20natural%20light&image_size=landscape_4_3',
+    title: '零碳工厂',
+    desc: '提供ESG合规、碳足迹核算、碳排放核查及CBAM申报等一站式零碳服务。',
+    img: 'https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?q=80&w=1000&auto=format&fit=crop',
   },
   {
-    title: '专利技术',
-    desc: '1项外观专利、2项实用新型专利、1份版权证书。',
-    img: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Close-up%20of%20patent%20certificates%20and%20innovative%20smart%20water%20bottle%20technology%20on%20a%20clean%20white%20desk%2C%20professional%20product%20photography&image_size=landscape_4_3',
+    title: '虚拟电厂',
+    desc: '聚合分布式电源、储能及可调负荷，参与电网调峰填谷，创造更大价值。',
+    img: 'https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=1000&auto=format&fit=crop',
+  },
+  {
+    title: '电力运维托管',
+    desc: 'AI驱动、主动守护，提供输变配电工程及智能微网全生命周期运维。',
+    img: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1000&auto=format&fit=crop',
+  },
+  {
+    title: '新能源投资运营',
+    desc: '聚焦风电、光伏、储能、充电桩等清洁能源项目的投资开发与运营管理。',
+    img: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1000&auto=format&fit=crop',
   },
 ];
 
 const DEFAULT_PRODUCTS: Product[] = [
-  { id: 1, category: '智能水杯', name: '儿童指纹智能水杯 Pro', desc: '配备指纹识别功能，安全卫生', image: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=A%20premium%20kids%20smart%20water%20bottle%20with%20fingerprint%20lock%20and%20LED%20display%2C%20product%20photography%2C%20clean%20white%20background&image_size=landscape_4_3', sort_order: 0 },
-  { id: 2, category: '智能水杯', name: '儿童智能水杯 Mini', desc: '小巧便携，适合3-6岁儿童', image: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=A%20compact%20colorful%20kids%20smart%20water%20bottle%2C%20mini%20size%2C%20product%20photography%2C%20clean%20white%20background&image_size=landscape_4_3', sort_order: 1 },
-  { id: 3, category: '智能水杯', name: '儿童智能水杯 Plus', desc: '大容量设计，适合户外活动', image: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=A%20large%20capacity%20kids%20smart%20water%20bottle%20with%20straw%20and%20colorful%20protective%20sleeve%2C%20product%20photography&image_size=landscape_4_3', sort_order: 2 },
-  { id: 4, category: '饮水App', name: '贝安星饮水App', desc: '实时同步饮水数据，智能提醒', image: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Smartphone%20screen%20showing%20a%20cute%20water%20drinking%20tracker%20app%20for%20kids%20with%20charts%20and%20rewards%2C%20UI%20mockup%2C%20clean%20white%20background&image_size=landscape_4_3', sort_order: 0 },
-  { id: 5, category: '健康服务', name: '个性化饮水计划', desc: '根据年龄定制专属饮水方案', image: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=A%20weekly%20water%20drinking%20schedule%20planner%20for%20kids%20with%20colorful%20stickers%2C%20flat%20lay%2C%20clean%20white%20background&image_size=landscape_4_3', sort_order: 0 },
-  { id: 6, category: '专利技术', name: '实用新型专利证书', desc: '2项实用新型专利，保障核心技术', image: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Official%20looking%20utility%20model%20patent%20certificate%20for%20fingerprint%20lock%20water%20bottle%2C%20professional%20document%20photography&image_size=landscape_4_3', sort_order: 0 },
+  { id: 1, category: '售电业务', name: '全流程售电代理服务', desc: '用电分析、交易策略制定、交易执行、结算对账等全流程服务', image: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=1000&auto=format&fit=crop', sort_order: 0 },
+  { id: 2, category: '售电业务', name: '电力交易托管服务', desc: '依托辅助决策平台与专业分析师团队，提供全/半托管服务', image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1000&auto=format&fit=crop', sort_order: 1 },
+  { id: 3, category: '售电业务', name: '企业用电成本优化方案', desc: '定制化用电分析与策略，帮助企业降本增效', image: 'https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?q=80&w=1000&auto=format&fit=crop', sort_order: 2 },
+  { id: 4, category: '绿电绿证', name: '绿电绿证交易服务', desc: '证电合一，提供权威可信的绿色电力消费凭证', image: 'https://images.unsplash.com/photo-1466611653911-95081537e5b7?q=80&w=1000&auto=format&fit=crop', sort_order: 0 },
+  { id: 5, category: '零碳工厂', name: '零碳工厂一站式建设', desc: '碳足迹核算、碳排放核查、CBAM申报及ESG合规服务', image: 'https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=1000&auto=format&fit=crop', sort_order: 0 },
+  { id: 6, category: '虚拟电厂', name: '虚拟电厂聚合运营', desc: '聚合分布式资源，参与电网调峰填谷，优化用能配置', image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1000&auto=format&fit=crop', sort_order: 0 },
 ];
 
 export function ProductsPage() {

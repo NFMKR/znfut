@@ -6,11 +6,11 @@ export default defineConfig({
   plugins: [react()],
   server: {
     proxy: {
-      '/api': {
-        target: 'http://localhost:6012',
-        changeOrigin: true,
+        '/api': {
+          target: 'http://localhost:6015',
+          changeOrigin: true,
+        },
       },
-    },
   },
   build: {
     outDir: 'dist',

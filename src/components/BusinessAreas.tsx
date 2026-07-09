@@ -12,24 +12,34 @@ interface Area {
 
 const DEFAULT_AREAS: Area[] = [
   {
-    title: '智能水杯',
-    desc: '指纹识别智能水杯，安全卫生，防止拿错。',
-    img: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=A%20colorful%20kids%20smart%20water%20bottle%20with%20fingerprint%20recognition%20lock%20on%20a%20clean%20white%20background%2C%20product%20photography%2C%20soft%20studio%20lighting%2C%20high%20detail&image_size=landscape_4_3',
+    title: '售电业务',
+    desc: '深耕电力交易市场，帮助用户降低用电成本，已累计服务1万+用户、交易300亿千瓦时电量。',
+    img: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=1000&auto=format&fit=crop',
   },
   {
-    title: '饮水App',
-    desc: '同步饮水曲线，个性化饮水计划管理。',
-    img: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Flat%20lay%20of%20a%20smartphone%20showing%20a%20water%20drinking%20tracking%20app%20next%20to%20a%20colorful%20kids%20smart%20water%20bottle%2C%20clean%20minimal%20white%20background%2C%20soft%20studio%20lighting%2C%20product%20photography&image_size=landscape_4_3',
+    title: '电力交易托管',
+    desc: '依托电力交易辅助决策平台与专业分析师团队，提供全流程或半托管式电力交易服务。',
+    img: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1000&auto=format&fit=crop',
   },
   {
-    title: '健康服务',
-    desc: '喝水任务与奖励机制，培养良好习惯。',
-    img: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Cheerful%20child%20drinking%20water%20from%20a%20smart%20water%20bottle%20in%20a%20bright%20modern%20living%20room%2C%20lifestyle%20photography%2C%20warm%20natural%20light&image_size=landscape_4_3',
+    title: '绿电绿证交易',
+    desc: '“证电合一”绿电交易与绿证服务，助力企业完成可再生能源消纳与碳排放抵扣。',
+    img: 'https://images.unsplash.com/photo-1466611653911-95081537e5b7?q=80&w=1000&auto=format&fit=crop',
   },
   {
-    title: '专利技术',
-    desc: '1项外观专利、2项实用新型专利、1份版权证书。',
-    img: 'https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Close-up%20of%20patent%20certificates%20and%20innovative%20smart%20water%20bottle%20technology%20on%20a%20clean%20white%20desk%2C%20professional%20product%20photography&image_size=landscape_4_3',
+    title: '零碳工厂',
+    desc: '提供ESG合规、碳足迹核算、碳排放核查及CBAM申报等一站式零碳工厂建设服务。',
+    img: 'https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?q=80&w=1000&auto=format&fit=crop',
+  },
+  {
+    title: '虚拟电厂',
+    desc: '聚合分布式电源、储能及可调负荷，优化用能配置，参与电网调峰填谷，创造更大电力价值。',
+    img: 'https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=1000&auto=format&fit=crop',
+  },
+  {
+    title: '电力运维托管',
+    desc: 'AI驱动、主动守护，提供220kV及以下输变配电工程、光储充一体化及智能微网运维服务。',
+    img: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1000&auto=format&fit=crop',
   },
 ];
 

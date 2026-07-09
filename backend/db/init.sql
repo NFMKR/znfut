@@ -1,8 +1,5 @@
-CREATE DATABASE IF NOT EXISTS website10admin
-  DEFAULT CHARACTER SET utf8mb4
-  COLLATE utf8mb4_unicode_ci;
-
-USE website10admin;
+-- 数据库与用户创建请使用 init-privileges.sql（需 root 或具备 GRANT 权限的账号执行）
+-- 本脚本由业务用户执行，仅初始化表结构；连接已使用 backend/.env 中的 DB_NAME
 
 CREATE TABLE IF NOT EXISTS admins (
   id INT AUTO_INCREMENT PRIMARY KEY,

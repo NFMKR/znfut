@@ -27,10 +27,10 @@ export function AboutPage() {
   });
 
   const stats = [
-    { value: '16亿+', label: t('about.stats.population') },
-    { value: '70%', label: t('about.stats.parentConcern') },
-    { value: '45%', label: t('about.stats.momAnxiety') },
-    { value: '3项', label: t('about.stats.patents') }
+    { value: '1万+', label: t('about.stats.population') },
+    { value: '300亿千瓦时', label: t('about.stats.parentConcern') },
+    { value: '3亿元', label: t('about.stats.momAnxiety') },
+    { value: '20人', label: t('about.stats.patents') }
   ];
 
   return (

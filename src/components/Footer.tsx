@@ -49,7 +49,7 @@ export function Footer() {
           <div className="lg:col-span-5 pr-8">
             <Link to="/" className="flex items-center gap-2 mb-8 cursor-pointer group">
               <img
-                src="/logo.png"
+                src="/logo.jpg"
                 alt={t('nav.brandName')}
                 className="w-22 h-22 -my-3 object-contain transition-transform group-hover:scale-105 duration-300"
               />
@@ -63,11 +63,11 @@ export function Footer() {
             <div className="flex flex-col gap-5 text-[13px] font-light">
               <div className="flex items-center gap-4 hover:text-gray-900 transition-colors cursor-pointer">
                 <Phone className="w-4 h-4 text-gray-300" strokeWidth={1.5} />
-                <span>400-800-8888</span>
+                <span>400-711-8088</span>
               </div>
               <div className="flex items-center gap-4 hover:text-gray-900 transition-colors cursor-pointer">
                 <Mail className="w-4 h-4 text-gray-300" strokeWidth={1.5} />
-                <span>info@bayanxun.com</span>
+                <span>znfut@znfut.com</span>
               </div>
               <div className="flex items-start gap-4 hover:text-gray-900 transition-colors cursor-pointer">
                 <MapPin className="w-4 h-4 text-gray-300 mt-0.5 shrink-0" strokeWidth={1.5} />
