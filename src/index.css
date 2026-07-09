@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #0D9488;
+  --color-brand-hover: #0F766E;
+  --color-brand-light: #F0FDFA;
+}
+
+/* 页面背景：顶部极淡 Teal 水汽光晕 + 纯白主体，营造"健康清新"氛围但不失极简质感 */
+.bg-page {
+  background:
+    radial-gradient(ellipse 90% 60% at 50% -10%, rgba(13, 148, 136, 0.06), transparent 70%),
+    linear-gradient(180deg, #FAFEFC 0%, #FFFFFF 320px);
+  background-attachment: fixed;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}

@@ -1,0 +1,161 @@
+import { motion } from 'motion/react';
+import { Rocket, Droplets, Award, Globe } from 'lucide-react';
+import { useApiDataStatus, useBanner } from '../hooks/useApiData';
+import { useTranslation } from 'react-i18next';
+
+const ICONS = [Rocket, Droplets, Award, Globe];
+
+interface Milestone {
+  year: string;
+  text: string;
+}
+
+export function AboutPage() {
+  const { t } = useTranslation();
+  const { data: milestones, hasBackendData } = useApiDataStatus<Milestone[]>('/milestones', []);
+
+  const banner = useBanner('about', {
+    id: 0,
+    key: 'about',
+    title: t('about.title'),
+    subtitle: t('about.bannerDesc'),
+    image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2000&auto=format&fit=crop',
+    cta_text: '',
+    cta_link: '',
+    sort_order: 0,
+    is_active: 1,
+  });
+
+  const stats = [
+    { value: '16亿+', label: t('about.stats.population') },
+    { value: '70%', label: t('about.stats.parentConcern') },
+    { value: '45%', label: t('about.stats.momAnxiety') },
+    { value: '3项', label: t('about.stats.patents') }
+  ];
+
+  return (
+    <div className="pt-[72px] min-h-screen bg-page pb-32">
+      {/* Banner */}
+      <div className="relative h-[50vh] min-h-[400px] w-full overflow-hidden">
+        <img
+          src={banner.image || 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2000&auto=format&fit=crop'}
+          alt={banner.title}
+          className="w-full h-full object-cover object-center"
+        />
+        <div className="absolute inset-0 bg-black/60"></div>
+        <div className="absolute inset-0 flex flex-col justify-center max-w-[1200px] mx-auto px-6 lg:px-12">
+          <motion.div
+            initial={{ opacity: 0, x: -30 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 1, ease: [0.16, 1, 0.3, 1] }}
+            className="max-w-3xl"
+          >
+            <h1 className="text-4xl md:text-6xl font-medium text-white tracking-tight mb-8 leading-tight">
+              {banner.title}
+            </h1>
+            <p className="text-lg text-white/80 leading-relaxed font-light">
+              {banner.subtitle}
+            </p>
+          </motion.div>
+        </div>
+      </div>
+
+      <div className="max-w-[1200px] mx-auto px-6 lg:px-12 mt-24">
+        {/* Stats */}
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-32">
+          {stats.map((stat, i) => (
+            <motion.div
+              key={i}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: i * 0.1, duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+              className="bg-white border border-gray-100 p-8 hover:border-gray-200 hover:shadow-lg transition-all duration-300"
+            >
+              <div className="text-4xl font-medium text-gray-900 mb-3">{stat.value}</div>
+              <div className="text-[13px] text-gray-500 font-light tracking-wide">{stat.label}</div>
+            </motion.div>
+          ))}
+        </div>
+
+        {/* Story */}
+        <div className="flex flex-col lg:flex-row gap-16 mb-32 items-center">
+          <div className="flex-1">
+            <h2 className="text-3xl font-medium text-gray-900 mb-8 tracking-tight">{t('about.story')}</h2>
+            <div className="w-8 h-[1px] bg-gray-400 mb-10"></div>
+            <div className="space-y-6 text-gray-500 leading-relaxed font-light text-[15px]">
+              <p>{t('about.storyP1')}</p>
+              <p>{t('about.storyP2')}</p>
+              <p>{t('about.storyP3')}</p>
+            </div>
+            <div className="mt-8 pt-6 border-t border-gray-100">
+              <p className="text-[15px] font-medium text-gray-900 tracking-wide">{t('about.vision')}</p>
+            </div>
+          </div>
+          <div className="flex-1 w-full">
+            <div className="relative aspect-[4/3] bg-gray-100 overflow-hidden">
+              <img 
+                src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?q=80&w=1000&auto=format&fit=crop" 
+                alt="Company HQ" 
+                className="w-full h-full object-cover"
+              />
+            </div>
+          </div>
+        </div>
+
+        {/* Timeline - 后端无数据时隐藏整个模块 */}
+        {hasBackendData && milestones.length > 0 && (
+        <div className="bg-white py-24 md:py-32 -mx-6 lg:-mx-12 px-6 lg:px-12 mt-24">
+          <div className="max-w-[1200px] mx-auto">
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+              className="text-center mb-16 md:mb-20"
+            >
+              <h2 className="text-4xl md:text-5xl font-medium text-gray-900 tracking-tight mb-6">
+                {t('about.timeline')}
+              </h2>
+              <p className="text-gray-500 text-lg font-light max-w-2xl mx-auto">
+                {t('about.timelineDesc')}
+              </p>
+            </motion.div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+              {milestones.map((item, i) => {
+                const Icon = ICONS[i % ICONS.length];
+                return (
+                  <motion.div
+                    key={i}
+                    initial={{ opacity: 0, y: 30 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: i * 0.1, duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+                    className="group bg-white border border-gray-100 p-8 lg:p-10 hover:border-teal-200 hover:shadow-xl hover:shadow-teal-50 transition-all duration-300"
+                  >
+                    <div className="flex items-start gap-6">
+                      <div className="shrink-0 w-14 h-14 bg-[#0F766E] rounded-full flex items-center justify-center group-hover:bg-[#0D9488] transition-colors duration-300">
+                        <Icon className="w-6 h-6 text-white" strokeWidth={1.5} />
+                      </div>
+                      <div className="flex-1 min-w-0">
+                        <div className="text-3xl lg:text-4xl font-medium text-gray-900 tracking-tight mb-3">
+                          {item.year}
+                        </div>
+                        <div className="w-8 h-[2px] bg-[#0D9488] mb-5"></div>
+                        <p className="text-gray-500 text-[15px] leading-relaxed font-light">
+                          {item.text}
+                        </p>
+                      </div>
+                    </div>
+                  </motion.div>
+                );
+              })}
+            </div>
+          </div>
+        </div>
+        )}
+      </div>
+    </div>
+  );
+}

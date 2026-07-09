@@ -1,0 +1,8 @@
+{
+  "name": "Beianxing",
+  "description": "A high-quality corporate website clone for a clean energy company, featuring modern layouts and animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

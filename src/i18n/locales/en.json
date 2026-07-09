@@ -1,0 +1,227 @@
+{
+  "nav": {
+    "brandName": "BAYANSUN",
+    "home": "Home",
+    "products": "Products",
+    "support": "Support",
+    "news": "News",
+    "sustainability": "Brand",
+    "about": "About"
+  },
+  "common": {
+    "siteTitle": "Bei'anxing - Guarding Children's Healthy Hydration",
+    "learnMore": "Learn More",
+    "readMore": "Read More",
+    "viewAll": "View All",
+    "loadMore": "Load More",
+    "loading": "Loading...",
+    "allLoaded": "All loaded",
+    "noData": "No data available",
+    "language": "Language",
+    "search": "Search",
+    "searchPlaceholder": "Search products, news...",
+    "searchHint": "Enter a keyword to search products and news",
+    "searchNoResult": "No results found. Try a different keyword.",
+    "searchProducts": "Products",
+    "searchNews": "News",
+    "searchPages": "Pages",
+    "close": "Close"
+  },
+  "home": {
+    "featuredStory": "Featured Story",
+    "heroTitle": "BAYANSUN\nGuarding Children's Healthy Hydration",
+    "heroDesc": "Focused on smart water bottles for children aged 3-12, providing parents with safe, healthy, and fun hydration solutions. Delivering a brand culture that cares for students' growth and strengthens emotional connections.",
+    "coreBusiness": "Core Business",
+    "viewAllProducts": "View All Products",
+    "latestNews": "Latest News",
+    "browseNews": "Browse News Center"
+  },
+  "products": {
+    "title": "Products",
+    "subtitle": "Explore the full range of BAYANSUN products, safeguarding your child's healthy hydration.",
+    "allProducts": "All Products",
+    "learnDetail": "Learn More",
+    "noProducts": "No products available",
+    "allProductsLoaded": "All products loaded",
+    "backToList": "Back to Products",
+    "noDesc": "No detailed description available"
+  },
+  "news": {
+    "title": "News Center",
+    "subtitle": "Stay updated with the latest BAYANSUN news and industry insights",
+    "categories": {
+      "all": "All News",
+      "company": "Company News",
+      "product": "Product News",
+      "event": "Events"
+    },
+    "readFull": "Read Full Article",
+    "noNews": "No news available"
+  },
+  "about": {
+    "title": "About BAYANSUN",
+    "bannerDesc": "BAYANSUN is an innovative technology brand focused on smart water bottles for children, dedicated to providing safe, healthy, and fun hydration solutions for families worldwide.",
+    "stats": {
+      "population": "Global Target Population",
+      "parentConcern": "Parents Worry About Hydration",
+      "momAnxiety": "Moms Anxious About Drinking",
+      "patents": "Patent Certifications"
+    },
+    "story": "Company Profile",
+    "storyP1": "BAYANSUN is dedicated to the school-age population aged 6-15 and is a specialized brand focusing on student health products. Upholding the core philosophy of \"Technology safeguards growth, aesthetics accompanies daily life\", the brand integrates research and development, design, production, sales, and supporting services, establishing a student health intelligent ecosystem that integrates software and hardware, and unifies product and service offerings.",
+    "storyP2": "The company's core development logic revolves around collaborative hardware and software development, as well as mutual empowerment through product and service provision. It precisely targets the rigid demand for healthy growth among teenagers and adheres to the product criteria of \"easy to use, good-looking, and reassuring\". The research and development side deeply integrates intelligent sensing technology, ergonomic principles, child safety standards, and modern aesthetic design, balancing product practicality and appearance quality. The production side relies on independent research and development capabilities and a stable and mature supply chain, coupled with a rigorous quality control system throughout the entire process, ensuring that every product is safe, reliable, and outstanding in terms of appearance from the source.",
+    "storyP3": "Focusing on the critical stage of growth for adolescents aged 6-15, the brand continues to iterate and innovate. It has now launched multiple benchmark products such as the smart fingerprint water cup, empowering growth with technology and embellishing daily life with aesthetics. It is committed to becoming a caring and healthy guardian partner that accompanies the growth of countless children.",
+    "vision": "Corporate vision: Guardian star for underage children",
+    "timeline": "Our Journey",
+    "timelineDesc": "Witness every step of BAYANSUN from brand founding to global expansion"
+  },
+  "support": {
+    "title": "Service & Support",
+    "subtitle": "Comprehensive professional service, 24/7 safeguarding you and your child's healthy hydration.",
+    "cards": {
+      "afterSales": "After-Sales Support",
+      "afterSalesDesc": "Providing product warranty services to protect user rights.",
+      "techConsult": "Technical Consulting",
+      "techConsultDesc": "Professional customer service team answering product usage questions.",
+      "software": "Software Services",
+      "softwareDesc": "Continuously updating and optimizing software features for better user experience.",
+      "healthGuide": "Health Guidance",
+      "healthGuideDesc": "Providing scientific hydration health advice based on big data analysis."
+    },
+    "contact": "Contact Us",
+    "hotline": "Service Hotline",
+    "hotlineCN": "400-801-9996 (Mainland China)",
+    "hotlineGlobal": "+86 551 6532 7877 (International)",
+    "emailSupport": "Email Support",
+    "address": "Headquarters",
+    "addressValue": "Technology Park, Pudong New Area, Shanghai, China",
+    "leaveMessage": "Leave a Message",
+    "form": {
+      "name": "Name *",
+      "email": "Email *",
+      "company": "Company Name",
+      "content": "Message *",
+      "submit": "Submit Message",
+      "submitting": "Submitting...",
+      "success": "Message submitted successfully! We will reply to you soon.",
+      "errorName": "Please enter your name",
+      "errorEmail": "Please enter your email",
+      "errorEmailInvalid": "Please enter a valid email address",
+      "errorContent": "Please enter your message",
+      "errorNetwork": "Network error, please try again later"
+    }
+  },
+  "sustainability": {
+    "title": "Brand Philosophy",
+    "subtitle": "Upholding the mission of \"Guarding Children's Healthy Hydration,\" we are committed to providing every family with safe, healthy, and fun smart hydration solutions.",
+    "cards": {
+      "safety": "Safe Materials",
+      "safetyDesc": "Using food-grade safe materials, certified by multiple international safety standards, ensuring children's drinking safety.",
+      "health": "Health Guardian",
+      "healthDesc": "Focusing on cultivating children's healthy hydration habits, making drinking fun through smart technology.",
+      "quality": "Quality Assurance",
+      "qualityDesc": "Strict quality control system, every product goes through multiple inspection processes.",
+      "user": "Customer First",
+      "userDesc": "Listening to the needs of parents and children, continuously optimizing product experience and service."
+    },
+    "commitment": "Brand Commitment",
+    "commitmentDesc": "We promise to provide every child with a safe, healthy, and fun hydration experience. From material selection to production, from design to service, every step is strictly controlled to ensure the perfect unity of product quality and user experience.",
+    "learnMore": "Learn More"
+  },
+  "footer": {
+    "desc": "Focused on smart water bottles for children aged 3-12, providing parents with safe, healthy, and fun hydration solutions, making every drink safe and joyful.",
+    "productSeries": "Product Series",
+    "serviceSupport": "Service & Support",
+    "quickLinks": "Quick Links",
+    "products": {
+      "smartCup": "Smart Water Bottle",
+      "app": "Hydration App",
+      "health": "Health Services",
+      "patent": "Patented Technology"
+    },
+    "services": {
+      "afterSales": "After-Sales Service",
+      "download": "Download Center",
+      "faq": "FAQ",
+      "consult": "Online Consultation",
+      "contact": "Contact Us"
+    },
+    "links": {
+      "story": "Brand Story",
+      "news": "News Center",
+      "careers": "Careers",
+      "brand": "Brand Philosophy",
+      "partners": "Partners"
+    },
+    "copyright": "© {{year}} BAYANSUN. All Rights Reserved.",
+    "privacy": "Privacy Policy",
+    "legal": "Legal Notice",
+    "sitemap": "Sitemap"
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "updatedAt": "Last updated: {{date}}",
+    "intro": "BAYANSUN (\"we\") understands the importance of your personal information. In accordance with applicable laws and regulations, we take appropriate security measures to protect your personal information. This policy applies to your access to our services through our official website, mobile applications, and other products and services.",
+    "collection": {
+      "title": "Information Collection",
+      "body": "We may collect the following information related to you:\n(1) Information you actively provide, including name, email, phone, message content, etc.;\n(2) Information automatically collected when you visit our website, including IP address, browser type, access time, pages visited, etc.;\n(3) Drinking water data and device information collected with your authorization when using our smart water bottle and companion App."
+    },
+    "use": {
+      "title": "Information Use",
+      "body": "The information we collect will be used to:\n(1) Provide, maintain, and improve our products and services;\n(2) Process your inquiries, complaints, and after-sales service requests;\n(3) Send you product news and event notifications (you may opt out at any time);\n(4) Conduct necessary security protection and anti-fraud;\n(5) Comply with mandatory legal and regulatory requirements."
+    },
+    "sharing": {
+      "title": "Information Sharing",
+      "body": "Without your consent, we will not share your personal information with any third party, except in the following circumstances:\n(1) Sharing with our authorized partners solely to complete services you requested;\n(2) Mandatory requirements under laws, regulations, or administrative/judicial authorities;\n(3) Transfers as part of business assets in mergers, acquisitions, or asset transfers."
+    },
+    "security": {
+      "title": "Information Security",
+      "body": "We use industry-standard security measures to protect your personal information, including encrypted data transmission, access control, and security audits. While we strive to take reasonable security measures, the Internet environment is not absolutely secure and we cannot guarantee absolute information security. In the event of a personal information breach, we will notify you in a timely manner as required by law."
+    },
+    "children": {
+      "title": "Protection of Minors",
+      "body": "Our products are primarily designed for children aged 3-12 and their parents. For personal information of minors, we will process it with the consent of their guardians in accordance with applicable laws and regulations. Guardians have the right to query, correct, or delete their minor children's personal information at any time."
+    },
+    "rights": {
+      "title": "Your Rights",
+      "body": "You have the following rights regarding your personal information:\n(1) Query, copy, correct, and delete personal information;\n(2) Withdraw authorization;\n(3) Delete your account;\n(4) Obtain a copy of your personal information. To exercise these rights, please contact us through the contact information at the bottom of this page."
+    },
+    "changes": {
+      "title": "Policy Changes",
+      "body": "This policy may be updated from time to time. The updated policy will be published on this page with an updated \"Last updated\" date. For material changes, we will notify you through website announcements, emails, or other reasonable means. Continued use of our services constitutes your acceptance of the updated policy."
+    },
+    "contactPrefix": "If you have any questions about this policy, please contact us at:",
+    "contactSuffix": ". We will reply within 15 business days."
+  },
+  "legal": {
+    "title": "Legal Notice",
+    "updatedAt": "Last updated: {{date}}",
+    "intro": "This legal notice applies to the BAYANSUN official website and its related services. Please read the following terms carefully before using this website. Accessing or using this website indicates that you agree to be bound by this notice.",
+    "ownership": {
+      "title": "Copyright Ownership",
+      "body": "All content on this website, including but not limited to text, images, audio, video, software, programs, and layout design, is owned by BAYANSUN and protected by the copyright laws of the People's Republic of China and relevant international conventions. Without written permission, no entity or individual may copy, reproduce, quote, link, scrape, or otherwise use the content of this website in any way."
+    },
+    "trademarks": {
+      "title": "Trademark Notice",
+      "body": "\"BAYANSUN\", \"贝安星\", and other trademarks, service marks, graphics, and logos appearing on this website are trademarks or registered trademarks of BAYANSUN. They may not be used in any way without our written permission."
+    },
+    "use": {
+      "title": "Terms of Use",
+      "body": "You must use this website for lawful purposes and comply with applicable laws and regulations. You must not:\n(1) Damage or interfere with the normal operation of this website in any way;\n(2) Access data, systems, or networks of this website without authorization;\n(3) Upload or distribute any illegal, infringing, or harmful content;\n(4) Impersonate others or provide false information."
+    },
+    "liability": {
+      "title": "Disclaimer",
+      "body": "We strive to provide accurate and complete information on this website, but make no express or implied warranties regarding its accuracy, completeness, or timeliness. To the extent permitted by law, we are not liable for any losses arising from the use of or inability to use the information on this website. This website may contain links to third-party websites, and we are not responsible for the content or privacy practices of those websites."
+    },
+    "links": {
+      "title": "Third-Party Links",
+      "body": "This website may contain links to third-party websites provided for your convenience. We are not responsible for the content, privacy policies, or practices of third-party websites. You access third-party websites at your own risk."
+    },
+    "jurisdiction": {
+      "title": "Governing Law and Dispute Resolution",
+      "body": "The interpretation, validity, and dispute resolution of this notice are governed by the laws of the People's Republic of China. Any dispute arising from the use of this website shall first be resolved through negotiation; if negotiation fails, either party may bring a lawsuit to the people's court with jurisdiction over BAYANSUN's location."
+    },
+    "contactPrefix": "If you have any questions about this notice, please contact us at:",
+    "contactSuffix": "."
+  }
+}
