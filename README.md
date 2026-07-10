@@ -37,7 +37,7 @@ npm run build:admin    # 后台 -> backend/admin
 npm run pm2:start      # 需要先全局安装 pm2：npm i -g pm2
 ```
 ## 后台登录
-- 地址： http://localhost:6015/admin （生产）或 http://localhost:6016/admin （开发）
+- 地址： http://localhost:6016/ （生产/开发均为此端口，由 admin-server.js 提供）
 - 默认账号： admin / admin123
 - 登录后可在左侧菜单管理：横幅、产品分类、产品、新闻、发展历程。
 ## 已实现的功能

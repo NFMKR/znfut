@@ -58,12 +58,6 @@ app.use('/api/upload', uploadRouter);
 // 上传文件静态访问
 app.use('/uploads', express.static(path.join(__dirname, 'public', 'uploads')));
 
-// 后台管理前端（构建产物）
-app.use('/admin', express.static(path.join(__dirname, 'admin')));
-app.get('/admin/*', (req, res) => {
-  res.sendFile(path.join(__dirname, 'admin', 'index.html'));
-});
-
 // 前台官网前端（构建产物）
 app.use(express.static(path.join(__dirname, 'public')));
 app.get('*', (req, res) => {
