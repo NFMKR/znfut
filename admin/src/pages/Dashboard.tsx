@@ -13,8 +13,8 @@ interface Stats {
 }
 
 const cards = [
-  { key: 'categories' as keyof Stats, label: '产品分类', icon: Layers },
-  { key: 'products' as keyof Stats, label: '产品条目', icon: Package },
+  { key: 'categories' as keyof Stats, label: '核心业务', icon: Layers },
+  { key: 'products' as keyof Stats, label: '产品', icon: Package },
   { key: 'banners' as keyof Stats, label: '横幅', icon: Image },
   { key: 'news' as keyof Stats, label: '新闻', icon: Newspaper },
   { key: 'milestones' as keyof Stats, label: '发展历程', icon: History },

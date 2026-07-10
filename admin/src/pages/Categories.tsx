@@ -68,7 +68,7 @@ export default function Categories() {
   };
 
   const remove = async (id: number) => {
-    if (!confirm('确定删除？该分类下的产品也会被删除。')) return;
+    if (!confirm('确定删除？该业务下的产品也会被删除。')) return;
     await api.delete(`/categories/${id}`);
     load();
   };
@@ -77,14 +77,14 @@ export default function Categories() {
     <div>
       <div className="flex items-end justify-between mb-10">
         <div>
-          <h1 className="text-3xl font-medium text-gray-900 tracking-tight mb-3">产品分类</h1>
+          <h1 className="text-3xl font-medium text-gray-900 tracking-tight mb-3">核心业务</h1>
           <div className="w-10 h-[2px] bg-brand"></div>
         </div>
         <button
           onClick={openAdd}
           className="px-5 py-2.5 bg-gray-900 text-white text-[13px] font-medium rounded-lg hover:bg-brand transition-colors"
         >
-          新增分类
+          新增业务
         </button>
       </div>
 
@@ -92,7 +92,7 @@ export default function Categories() {
         loading={loading}
         data={items}
         columns={[
-          { key: 'title', label: '分类名称' },
+          { key: 'title', label: '业务名称' },
           {
             key: 'desc',
             label: '简介',
@@ -141,12 +141,12 @@ export default function Categories() {
         ]}
       />
 
-      <Modal open={modal} onClose={() => setModal(false)} title={editId ? '编辑分类' : '新增分类'}>
+      <Modal open={modal} onClose={() => setModal(false)} title={editId ? '编辑业务' : '新增业务'}>
         <form onSubmit={save}>
-          <Field label="分类名称" value={form.title} onChange={(v) => setForm({ ...form, title: v })} />
+          <Field label="业务名称" value={form.title} onChange={(v) => setForm({ ...form, title: v })} />
           <Field label="简介" value={form.desc} onChange={(v) => setForm({ ...form, desc: v })} textarea />
           <ImageUpload
-            label="分类图片"
+            label="业务图片"
             value={form.img}
             onChange={(v) => setForm({ ...form, img: v })}
           />

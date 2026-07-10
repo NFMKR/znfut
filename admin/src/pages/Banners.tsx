@@ -23,7 +23,7 @@ const TABS = [
   { key: 'home', label: '首页横幅' },
   { key: 'products', label: '产品页横幅' },
   { key: 'support', label: '服务支持页横幅' },
-  { key: 'sustainability', label: '品牌理念页横幅' },
+  { key: 'sustainability', label: '发展理念页横幅' },
   { key: 'about', label: '关于我们页横幅' },
   { key: 'news', label: '新闻中心页横幅' },
 ];
