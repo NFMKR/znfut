@@ -1,6 +1,4 @@
 node_modules/
-dist/
-admin/dist/
 backend/node_modules/
 
 # 日志
@@ -10,7 +8,6 @@ yarn-debug.log*
 yarn-error.log*
 
 # 环境变量
-.env
 .env.local
 .env.*.local
 
