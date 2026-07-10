@@ -111,7 +111,7 @@ export function ProductsPage() {
   };
 
   return (
-    <div className="pt-[72px] min-h-screen bg-page pb-32">
+    <div className="pt-16 min-h-screen bg-page pb-32">
       <div className="relative h-[50vh] min-h-[400px] w-full mb-24 overflow-hidden">
         <img
           src={assetUrl(banner.image) || 'https://images.unsplash.com/photo-1516972810927-80185027ca84?q=80&w=2000&auto=format&fit=crop'}

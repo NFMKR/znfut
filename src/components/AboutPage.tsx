@@ -34,7 +34,7 @@ export function AboutPage() {
   ];
 
   return (
-    <div className="pt-[72px] min-h-screen bg-page pb-32">
+    <div className="pt-16 min-h-screen bg-page pb-32">
       {/* Banner */}
       <div className="relative h-[50vh] min-h-[400px] w-full overflow-hidden">
         <img

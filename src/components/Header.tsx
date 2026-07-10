@@ -32,17 +32,17 @@ export function Header() {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white/95 backdrop-blur-sm ${
-        isScrolled ? 'shadow-[0_1px_2px_rgb(0,0,0,0.02)] py-4' : 'py-5'
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white/95 backdrop-blur-sm h-16 flex items-center ${
+        isScrolled ? 'shadow-[0_1px_2px_rgb(0,0,0,0.02)]' : ''
       }`}
     >
-      <div className="max-w-[1200px] mx-auto px-6 lg:px-12 flex items-center justify-between">
+      <div className="max-w-[1200px] mx-auto px-6 lg:px-12 flex items-center justify-between w-full">
         {/* Logo */}
         <Link to="/" className="flex items-center gap-2 cursor-pointer group">
           <img
             src="/logo.png"
             alt={t('nav.brandName')}
-            className="w-28 h-28 -my-5 object-contain transition-transform group-hover:scale-105 duration-300"
+            className="w-10 h-10 object-contain transition-transform group-hover:scale-105 duration-300"
           />
           <span className="hidden md:inline text-xl font-bold tracking-tighter leading-none text-gray-900 ml-1">
             {t('nav.brandName')}

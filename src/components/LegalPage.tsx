@@ -14,7 +14,7 @@ export function LegalPage() {
   ];
 
   return (
-    <div className="pt-[72px] min-h-screen bg-white">
+    <div className="pt-16 min-h-screen bg-white">
       <div className="max-w-[820px] mx-auto px-6 lg:px-12 py-24">
         <motion.div
           initial={{ opacity: 0, y: 20 }}

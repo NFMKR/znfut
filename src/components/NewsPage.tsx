@@ -98,7 +98,7 @@ export function NewsPage() {
   };
 
   return (
-    <div className="pt-[72px] min-h-screen bg-page pb-32">
+    <div className="pt-16 min-h-screen bg-page pb-32">
       {/* Banner */}
       <div className="relative h-[40vh] min-h-[300px] w-full mb-24 overflow-hidden">
         <img

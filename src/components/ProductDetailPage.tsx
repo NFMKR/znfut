@@ -48,7 +48,7 @@ export function ProductDetailPage() {
   }, [id]);
 
   return (
-    <div className="pt-[72px] min-h-screen bg-page pb-32">
+    <div className="pt-16 min-h-screen bg-page pb-32">
       <div className="max-w-[1200px] mx-auto px-6 lg:px-12 py-16">
         <Link
           to="/products"
