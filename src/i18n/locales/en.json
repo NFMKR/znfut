@@ -22,7 +22,11 @@
     "rdSubs": {
       "title": "R&D Technology",
       "desc": "Powered by AI and energy technology, building core capabilities such as the Virtual Power Plant cloud platform.",
-      "vppPlatform": "ZNFUT VPP Cloud Platform"
+      "vppPlatform": "ZNFUT VPP Cloud Platform",
+      "aiEnergyBrain": "AI Energy Brain",
+      "tradingPlatform": "Power Trading Decision Platform",
+      "zeroCarbonPlatform": "Zero-Carbon Factory Digital Platform",
+      "omMonitoring": "Smart O&M Monitoring System"
     },
     "serviceSubs": {
       "title": "Service",
@@ -42,6 +46,8 @@
       "desc": "Learn about ZNFUT's brand story, corporate vision, and development history.",
       "story": "Brand Story",
       "vision": "Vision",
+      "values": "Values",
+      "mission": "Mission",
       "timeline": "Milestones"
     },
     "mallSubs": {
@@ -136,12 +142,13 @@
     },
     "contact": "Contact Us",
     "hotline": "Service Hotline",
-    "hotlineCN": "18958008289 (Mainland China)",
-    "hotlineGlobal": "+86 18958008289 (International)",
+    "hotlineCN": "400-711-8088 (Mainland China)",
+    "hotlineGlobal": "+86 400-711-8088 (International)",
     "emailSupport": "Email Support",
     "address": "Headquarters",
     "addressValue": "3F, Building 1, No. 58 Guangming Road, Zhuanghang, Fengxian District, Shanghai, China",
     "leaveMessage": "Leave a Message",
+    "complaintTitle": "Complaints & Suggestions",
     "form": {
       "name": "Name *",
       "email": "Email *",
@@ -162,6 +169,14 @@
     "productSeries": "Service Series",
     "serviceSupport": "Service & Support",
     "quickLinks": "Quick Links",
+    "business": {
+      "electricitySales": "Electricity Sales",
+      "greenCertificates": "Green Power & Certificate Trading",
+      "zeroCarbonFactory": "Zero-Carbon Factories",
+      "virtualPowerPlant": "Virtual Power Plants",
+      "powerOperation": "Power O&M Trusteeship",
+      "newEnergyInvestment": "New Energy Investment"
+    },
     "products": {
       "smartCup": "Electricity Sales",
       "app": "Green Power & Certificates",
@@ -172,7 +187,7 @@
       "afterSales": "After-Sales Service",
       "download": "Download Center",
       "faq": "FAQ",
-      "consult": "Online Consultation",
+      "consult": "Consultation",
       "contact": "Contact Us"
     },
     "links": {

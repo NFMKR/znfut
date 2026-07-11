@@ -22,7 +22,11 @@
     "rdSubs": {
       "title": "研究開発",
       "desc": "AIとエネルギー技術を駆動し、仮想発電所クラウドプラットフォームなどの中核技術力を構築。",
-      "vppPlatform": "中能未来VPPクラウドプラットフォーム"
+      "vppPlatform": "中能未来VPPクラウドプラットフォーム",
+      "aiEnergyBrain": "AI エネルギーブレイン",
+      "tradingPlatform": "電力取引意思決定プラットフォーム",
+      "zeroCarbonPlatform": "ゼロカーボン工場デジタルプラットフォーム",
+      "omMonitoring": "スマート運用保守監視システム"
     },
     "serviceSubs": {
       "title": "サービス",
@@ -42,6 +46,8 @@
       "desc": "中能未来のブランドストーリー、企業ビジョン、発展の軌跡をご紹介。",
       "story": "ブランドストーリー",
       "vision": "企業ビジョン",
+      "values": "価値観",
+      "mission": "使命",
       "timeline": "発展の軌跡"
     },
     "mallSubs": {
@@ -136,12 +142,13 @@
     },
     "contact": "お問い合わせ",
     "hotline": "サービスホットライン",
-    "hotlineCN": "18958008289（中国本土）",
-    "hotlineGlobal": "+86 18958008289（海外）",
+    "hotlineCN": "400-711-8088（中国本土）",
+    "hotlineGlobal": "+86 400-711-8088（海外）",
     "emailSupport": "メールサポート",
     "address": "本社所在地",
     "addressValue": "中国上海市奉賢区荘行光明路58号1号棟3階",
     "leaveMessage": "メッセージを残す",
+    "complaintTitle": "苦情・ご意見",
     "form": {
       "name": "お名前 *",
       "email": "メールアドレス *",
@@ -162,6 +169,14 @@
     "productSeries": "サービス領域",
     "serviceSupport": "サービス＆サポート",
     "quickLinks": "クイックリンク",
+    "business": {
+      "electricitySales": "電力販売事業",
+      "greenCertificates": "グリーン電力・証書取引",
+      "zeroCarbonFactory": "ゼロカーボン工場",
+      "virtualPowerPlant": "仮想発電所",
+      "powerOperation": "電力運用保守受託",
+      "newEnergyInvestment": "新エネルギー投資運営"
+    },
     "products": {
       "smartCup": "電力販売",
       "app": "グリーン電力・証書",
@@ -172,7 +187,7 @@
       "afterSales": "アフターサービス",
       "download": "資料ダウンロード",
       "faq": "よくある質問",
-      "consult": "オンライン相談",
+      "consult": "相談",
       "contact": "お問い合わせ"
     },
     "links": {

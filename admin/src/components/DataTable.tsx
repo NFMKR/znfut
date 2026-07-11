@@ -20,6 +20,8 @@ export default function DataTable<T extends { id: number }>({
   loading,
   emptyText = '暂无数据',
 }: DataTableProps<T>) {
+  const safeData = Array.isArray(data) ? data : [];
+
   if (loading) {
     return (
       <div className="bg-white rounded-xl border border-gray-100 p-12 text-center text-gray-500 text-sm">
@@ -28,7 +30,7 @@ export default function DataTable<T extends { id: number }>({
     );
   }
 
-  if (data.length === 0) {
+  if (safeData.length === 0) {
     return (
       <div className="bg-white rounded-xl border border-gray-100 p-12 text-center text-gray-500 text-sm">
         {emptyText}
@@ -54,7 +56,7 @@ export default function DataTable<T extends { id: number }>({
             </tr>
           </thead>
           <tbody>
-            {data.map((item) => (
+            {safeData.map((item) => (
               <tr
                 key={item.id}
                 className="border-b border-gray-50 last:border-b-0 hover:bg-gray-50/50 transition-colors"

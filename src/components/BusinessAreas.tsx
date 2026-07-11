@@ -58,7 +58,7 @@ export function BusinessAreas() {
     : DEFAULT_AREAS;
 
   return (
-    <section className="py-24 bg-page px-6 lg:px-12">
+    <section id="core-business" className="py-24 bg-page px-6 lg:px-12">
       <div className="max-w-[1200px] mx-auto">
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6 px-2">
           <motion.div

@@ -1,6 +1,7 @@
 import express from 'express';
 import cors from 'cors';
 import dotenv from 'dotenv';
+import helmet from 'helmet';
 import path from 'path';
 import { fileURLToPath } from 'url';
 
@@ -11,11 +12,15 @@ import productsRouter from './routes/products.js';
 import bannersRouter from './routes/banners.js';
 
 import newsRouter from './routes/news.js';
+import mallRouter from './routes/mall.js';
 import milestonesRouter from './routes/milestones.js';
+import aboutSectionsRouter from './routes/aboutSections.js';
+import rdSectionsRouter from './routes/rdSections.js';
 import usersRouter from './routes/users.js';
 import contactRouter from './routes/contact.js';
 import uploadRouter from './routes/upload.js';
 import pool from './db/connection.js';
+import { sanitizeBody } from './middleware/sanitize.js';
 
 dotenv.config();
 
@@ -37,8 +42,10 @@ async function checkDatabase() {
 
 checkDatabase();
 
+app.use(helmet());
 app.use(cors());
-app.use(express.json());
+app.use(express.json({ limit: '10mb' }));
+app.use(sanitizeBody);
 
 app.get('/api/health', (req, res) => {
   res.json({ ok: true, time: new Date().toISOString() });
@@ -50,7 +57,10 @@ app.use('/api/core-business', coreBusinessRouter);
 app.use('/api/products', productsRouter);
 app.use('/api/banners', bannersRouter);
 app.use('/api/news', newsRouter);
+app.use('/api/mall', mallRouter);
 app.use('/api/milestones', milestonesRouter);
+app.use('/api/about-sections', aboutSectionsRouter);
+app.use('/api/rd-sections', rdSectionsRouter);
 app.use('/api/users', usersRouter);
 app.use('/api/contact', contactRouter);
 app.use('/api/upload', uploadRouter);

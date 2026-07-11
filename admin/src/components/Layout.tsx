@@ -7,10 +7,13 @@ import {
   Briefcase,
   Package,
   Newspaper,
+  ShoppingBag,
   History,
+  Building2,
   Users,
   MessageSquare,
   LogOut,
+  Cpu,
 } from 'lucide-react';
 
 const nav = [
@@ -18,9 +21,12 @@ const nav = [
   { to: '/banners', icon: Image, label: '横幅管理' },
   { to: '/core-business', icon: Briefcase, label: '核心业务' },
   { to: '/products', icon: Package, label: '产品管理' },
-  { to: '/news', icon: Newspaper, label: '新闻管理' },
+  { to: '/news', icon: Newspaper, label: '新闻动态' },
+  { to: '/mall', icon: ShoppingBag, label: '商城管理' },
+  { to: '/rd-sections', icon: Cpu, label: '研发技术' },
   { to: '/milestones', icon: History, label: '发展历程' },
-  { to: '/contact', icon: MessageSquare, label: '留言管理' },
+  { to: '/about-sections', icon: Building2, label: '关于我们' },
+  { to: '/contact', icon: MessageSquare, label: '投诉建议管理' },
   { to: '/users', icon: Users, label: '用户管理' },
 ];
 

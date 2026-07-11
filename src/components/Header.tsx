@@ -1,4 +1,4 @@
-import { Search, Menu, X, ArrowRight, ArrowUpRight } from 'lucide-react';
+import { Search, Menu, X, ArrowRight, ArrowUpRight, ChevronDown } from 'lucide-react';
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Link, useLocation } from 'react-router-dom';
@@ -45,7 +45,13 @@ export function Header() {
       label: t('nav.rd'),
       path: '/rd',
       description: t('nav.rdSubs.desc'),
-      children: [{ label: t('nav.rdSubs.vppPlatform'), path: '/rd/vpp-platform' }],
+      children: [
+        { label: t('nav.rdSubs.vppPlatform'), path: '/rd/vpp-platform' },
+        { label: t('nav.rdSubs.aiEnergyBrain'), path: '/rd/ai-energy-brain' },
+        { label: t('nav.rdSubs.tradingPlatform'), path: '/rd/trading-platform' },
+        { label: t('nav.rdSubs.zeroCarbonPlatform'), path: '/rd/zero-carbon-platform' },
+        { label: t('nav.rdSubs.omMonitoring'), path: '/rd/om-monitoring' },
+      ],
     },
     {
       label: t('nav.service'),
@@ -71,6 +77,8 @@ export function Header() {
       children: [
         { label: t('nav.aboutSubs.story'), path: '/about#story' },
         { label: t('nav.aboutSubs.vision'), path: '/about#vision' },
+        { label: t('nav.aboutSubs.values'), path: '/about#values' },
+        { label: t('nav.aboutSubs.mission'), path: '/about#mission' },
         { label: t('nav.aboutSubs.timeline'), path: '/about#timeline' },
       ],
     },

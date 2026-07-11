@@ -1,0 +1,14 @@
+CREATE TABLE IF NOT EXISTS about_sections (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  section_key VARCHAR(50) NOT NULL,
+  item_key VARCHAR(50),
+  title VARCHAR(255),
+  content TEXT,
+  value VARCHAR(100),
+  image VARCHAR(500),
+  translations TEXT NULL,
+  sort_order INT DEFAULT 0,
+  is_active TINYINT(1) DEFAULT 1,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+);

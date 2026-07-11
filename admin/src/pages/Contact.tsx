@@ -63,7 +63,7 @@ export default function Contact() {
     <div>
       <div className="flex items-end justify-between mb-10">
         <div>
-          <h1 className="text-3xl font-medium text-gray-900 tracking-tight mb-3">留言管理</h1>
+          <h1 className="text-3xl font-medium text-gray-900 tracking-tight mb-3">投诉建议管理</h1>
           <div className="w-10 h-[2px] bg-brand"></div>
         </div>
         <div className="flex items-center gap-3">

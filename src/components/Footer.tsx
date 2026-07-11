@@ -1,7 +1,7 @@
 import { Phone, Mail, MapPin } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { useState } from 'react';
+import { useState, type ReactNode } from 'react';
 
 interface FooterLink {
   label: string;
@@ -12,7 +12,7 @@ interface SocialAccount {
   key: string;
   label: string;
   qr: string;
-  icon: React.ReactNode;
+  icon: ReactNode;
 }
 
 const WechatWorkIcon = () => (
@@ -43,20 +43,20 @@ export function Footer() {
   const { t } = useTranslation();
   const [activeQr, setActiveQr] = useState<string | null>(null);
 
-  // 产品系列：统一跳转到产品页
+  // 业务系列：对应核心业务，跳转首页核心业务区域
   const PRODUCT_LINKS: FooterLink[] = [
-    { label: t('footer.products.smartCup'), to: '/products' },
-    { label: t('footer.products.app'), to: '/products' },
-    { label: t('footer.products.health'), to: '/products' },
-    { label: t('footer.products.patent'), to: '/products' },
+    { label: t('footer.business.electricitySales'), to: '/#core-business' },
+    { label: t('footer.business.greenCertificates'), to: '/#core-business' },
+    { label: t('footer.business.zeroCarbonFactory'), to: '/#core-business' },
+    { label: t('footer.business.virtualPowerPlant'), to: '/#core-business' },
+    { label: t('footer.business.powerOperation'), to: '/#core-business' },
+    { label: t('footer.business.newEnergyInvestment'), to: '/#core-business' },
   ];
 
-  // 服务与支持：加入原快速链接中的服务、新闻中心
+  // 服务与支持
   const SERVICE_LINKS: FooterLink[] = [
-    { label: t('footer.services.afterSales'), to: '/support' },
-    { label: t('footer.services.faq'), to: '/support' },
-    { label: t('footer.services.consult'), to: '/support' },
-    { label: t('footer.services.contact'), to: '/support' },
+    { label: t('footer.services.consult'), to: '/contact' },
+    { label: t('footer.services.contact'), to: '/contact' },
     { label: t('footer.links.service'), to: '/service' },
     { label: t('footer.links.news'), to: '/news' },
   ];
@@ -119,20 +119,20 @@ export function Footer() {
             <ul className="flex flex-col gap-3 text-[13px] font-light text-gray-500">
               <li>
                 <a
-                  href="tel:18958008289"
+                  href="tel:400-711-8088"
                   className="hover:text-gray-900 transition-colors inline-flex items-center gap-3"
                 >
                   <Phone className="w-4 h-4 text-gray-300" strokeWidth={1.5} />
-                  <span>18958008289</span>
+                  <span>400-711-8088</span>
                 </a>
               </li>
               <li>
                 <a
-                  href="mailto:zhongnengfuture@163.com"
+                  href="mailto:znfut@znfut.com"
                   className="hover:text-gray-900 transition-colors inline-flex items-center gap-3"
                 >
                   <Mail className="w-4 h-4 text-gray-300" strokeWidth={1.5} />
-                  <span>zhongnengfuture@163.com</span>
+                  <span>znfut@znfut.com</span>
                 </a>
               </li>
               <li>

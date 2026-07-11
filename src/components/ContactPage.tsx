@@ -56,7 +56,7 @@ export function ContactPage() {
           <div className="bg-white p-10 border border-gray-100 flex flex-col items-center text-center">
             <Mail className="w-7 h-7 text-brand mb-5" strokeWidth={1.5} />
             <h3 className="text-lg font-medium text-gray-900 mb-2">{t('support.emailSupport')}</h3>
-            <p className="text-gray-500 text-[14px] font-light">zhongnengfuture@163.com</p>
+            <p className="text-gray-500 text-[14px] font-light">znfut@znfut.com</p>
           </div>
           <div className="bg-white p-10 border border-gray-100 flex flex-col items-center text-center">
             <MapPin className="w-7 h-7 text-brand mb-5" strokeWidth={1.5} />

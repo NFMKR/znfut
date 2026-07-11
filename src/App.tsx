@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import { useEffect, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Header } from './components/Header';
@@ -11,11 +11,10 @@ import { Home } from './components/Home';
 import { ProductsPage } from './components/ProductsPage';
 import { ProductDetailPage } from './components/ProductDetailPage';
 import { SolutionsIndexPage, SolutionDetailPage } from './components/SolutionsPage';
-import { RDPage } from './components/RDPage';
+import { RDIndexPage, RDDetailPage } from './components/RDPage';
 import { ComplaintPage } from './components/ComplaintPage';
 import { ContactPage } from './components/ContactPage';
 import { MallPage } from './components/MallPage';
-import { SupportPage } from './components/SupportPage';
 import { NewsPage } from './components/NewsPage';
 import { AboutPage } from './components/AboutPage';
 import { PrivacyPage } from './components/PrivacyPage';
@@ -27,13 +26,25 @@ function ScrollToTop() {
   const isFirstRender = useRef(true);
 
   useEffect(() => {
+    // 处理锚点跳转
+    if (location.hash) {
+      const id = location.hash.replace('#', '');
+      const el = document.getElementById(id);
+      if (el) {
+        const headerOffset = 80;
+        const top = el.getBoundingClientRect().top + window.scrollY - headerOffset;
+        window.scrollTo({ top, behavior: 'smooth' });
+      }
+      return;
+    }
+
     // 只在路由真正切换时回到顶部，避免页面首次加载/刷新时自动跳顶
     if (isFirstRender.current) {
       isFirstRender.current = false;
       return;
     }
     window.scrollTo({ top: 0, behavior: 'smooth' });
-  }, [location.pathname]);
+  }, [location.pathname, location.hash]);
 
   return null;
 }
@@ -61,11 +72,11 @@ export default function App() {
             <Route path="/products/:id" element={<ProductDetailPage />} />
             <Route path="/solutions" element={<SolutionsIndexPage />} />
             <Route path="/solutions/:slug" element={<SolutionDetailPage />} />
-            <Route path="/rd" element={<RDPage />} />
-            <Route path="/rd/vpp-platform" element={<RDPage />} />
+            <Route path="/rd" element={<RDIndexPage />} />
+            <Route path="/rd/:slug" element={<RDDetailPage />} />
             <Route path="/service" element={<ComplaintPage />} />
             <Route path="/service/complaint" element={<ComplaintPage />} />
-            <Route path="/support" element={<SupportPage />} />
+            <Route path="/support" element={<Navigate to="/service" replace />} />
             <Route path="/news" element={<NewsPage />} />
             <Route path="/about" element={<AboutPage />} />
             <Route path="/contact" element={<ContactPage />} />

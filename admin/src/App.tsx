@@ -8,7 +8,10 @@ import Banners from './pages/Banners';
 import CoreBusiness from './pages/CoreBusiness';
 import Products from './pages/Products';
 import News from './pages/News';
+import Mall from './pages/Mall';
+import RDSections from './pages/RDSections';
 import Milestones from './pages/Milestones';
+import AboutSections from './pages/AboutSections';
 import Users from './pages/Users';
 import Contact from './pages/Contact';
 
@@ -34,7 +37,10 @@ function AppRoutes() {
         <Route path="core-business" element={<CoreBusiness />} />
         <Route path="products" element={<Products />} />
         <Route path="news" element={<News />} />
+        <Route path="mall" element={<Mall />} />
+        <Route path="rd-sections" element={<RDSections />} />
         <Route path="milestones" element={<Milestones />} />
+        <Route path="about-sections" element={<AboutSections />} />
         <Route path="users" element={<Users />} />
         <Route path="contact" element={<Contact />} />
       </Route>

@@ -6,7 +6,7 @@ import ImageUpload from '../components/ImageUpload';
 import DataTable from '../components/DataTable';
 import TranslationsField from '../components/TranslationsField';
 
-const CATEGORIES = ['公司动态', '产品资讯', '展会活动'];
+const CATEGORIES = ['公司动态', '行业资讯', '项目案例', '国家相关政策'];
 
 interface NewsItem {
   id: number;
@@ -99,14 +99,14 @@ export default function News() {
     <div>
       <div className="flex items-end justify-between mb-10">
         <div>
-          <h1 className="text-3xl font-medium text-gray-900 tracking-tight mb-3">新闻管理</h1>
+          <h1 className="text-3xl font-medium text-gray-900 tracking-tight mb-3">新闻动态</h1>
           <div className="w-10 h-[2px] bg-brand"></div>
         </div>
         <button
           onClick={openAdd}
           className="px-5 py-2.5 bg-gray-900 text-white text-[13px] font-medium rounded-lg hover:bg-brand transition-colors"
         >
-          新增新闻
+          新增新闻动态
         </button>
       </div>
 
@@ -175,7 +175,7 @@ export default function News() {
         ]}
       />
 
-      <Modal open={modal} onClose={() => setModal(false)} title={editId ? '编辑新闻' : '新增新闻'}>
+      <Modal open={modal} onClose={() => setModal(false)} title={editId ? '编辑新闻动态' : '新增新闻动态'}>
         <form onSubmit={save}>
           <Field label="日期" value={form.date} onChange={(v) => setForm({ ...form, date: v })} />
           <div className="mb-5">

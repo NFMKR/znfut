@@ -22,7 +22,11 @@
     "rdSubs": {
       "title": "研发技术",
       "desc": "以 AI 与能源科技驱动，打造虚拟电厂云平台等核心技术能力。",
-      "vppPlatform": "中能虚拟电厂云平台"
+      "vppPlatform": "中能虚拟电厂云平台",
+      "aiEnergyBrain": "AI 能源大脑",
+      "tradingPlatform": "电力交易辅助决策平台",
+      "zeroCarbonPlatform": "零碳工厂数字化平台",
+      "omMonitoring": "智慧运维监测系统"
     },
     "serviceSubs": {
       "title": "服务",
@@ -42,6 +46,8 @@
       "desc": "了解中能未来的品牌故事、企业愿景与发展历程。",
       "story": "品牌故事",
       "vision": "企业愿景",
+      "values": "价值观",
+      "mission": "使命",
       "timeline": "发展历程"
     },
     "mallSubs": {
@@ -136,12 +142,13 @@
     },
     "contact": "联系我们",
     "hotline": "服务热线",
-    "hotlineCN": "18958008289 (中国大陆区)",
-    "hotlineGlobal": "+86 18958008289 (海外)",
+    "hotlineCN": "400-711-8088 (中国大陆区)",
+    "hotlineGlobal": "+86 400-711-8088 (海外)",
     "emailSupport": "邮箱支持",
     "address": "总部地址",
     "addressValue": "上海市奉贤区庄行光明路 58 号 1 号楼 3 层",
     "leaveMessage": "给您留言",
+    "complaintTitle": "投诉建议",
     "form": {
       "name": "姓名 *",
       "email": "邮箱 *",
@@ -162,6 +169,14 @@
     "productSeries": "业务系列",
     "serviceSupport": "服务与支持",
     "quickLinks": "快速链接",
+    "business": {
+      "electricitySales": "售电业务",
+      "greenCertificates": "绿电绿证交易",
+      "zeroCarbonFactory": "零碳工厂",
+      "virtualPowerPlant": "虚拟电厂",
+      "powerOperation": "电力运维托管",
+      "newEnergyInvestment": "新能源投资运营"
+    },
     "products": {
       "smartCup": "售电业务",
       "app": "绿电绿证",
@@ -169,10 +184,10 @@
       "patent": "核心技术"
     },
     "services": {
-      "afterSales": "售后服务",
-      "download": "下载中心",
+      "afterSales": "售后支持",
+      "download": "资料下载",
       "faq": "常见问题",
-      "consult": "在线咨询",
+      "consult": "咨询",
       "contact": "联系我们"
     },
     "links": {

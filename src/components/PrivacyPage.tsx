@@ -54,8 +54,8 @@ export function PrivacyPage() {
           <div className="mt-20 pt-10 border-t border-gray-100">
             <p className="text-gray-500 text-[13px] font-light leading-relaxed">
               {t('privacy.contactPrefix')}{' '}
-              <a href="mailto:zhongnengfuture@163.com" className="text-gray-900 underline underline-offset-4">
-                zhongnengfuture@163.com
+              <a href="mailto:znfut@znfut.com" className="text-gray-900 underline underline-offset-4">
+                znfut@znfut.com
               </a>
               {t('privacy.contactSuffix')}
             </p>
