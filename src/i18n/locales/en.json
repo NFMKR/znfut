@@ -2,11 +2,39 @@
   "nav": {
     "brandName": "ZNFUT",
     "home": "Home",
-    "products": "Services",
-    "support": "Support",
+    "products": "Products & Solutions",
+    "rd": "R&D",
+    "service": "Service",
     "news": "News",
-    "sustainability": "Development",
-    "about": "About"
+    "about": "About",
+    "contact": "Contact",
+    "mall": "Mall",
+    "solutions": {
+      "title": "Products & Solutions",
+      "electricitySales": "Electricity Sales",
+      "greenCertificate": "Green Power & Certificates",
+      "zeroCarbonFactory": "Zero-Carbon Factory",
+      "virtualPowerPlant": "Virtual Power Plant",
+      "powerOm": "O&M Services",
+      "newEnergy": "New Energy Investment"
+    },
+    "rdSubs": {
+      "title": "R&D Technology",
+      "vppPlatform": "ZNFUT VPP Cloud Platform"
+    },
+    "serviceSubs": {
+      "title": "Service",
+      "complaint": "Complaints & Suggestions"
+    },
+    "newsSubs": {
+      "title": "News",
+      "company": "Company News",
+      "policy": "National Policy"
+    },
+    "mallSubs": {
+      "title": "Mall",
+      "shanghaiRetail": "Shanghai Retail Power Package"
+    }
   },
   "common": {
     "siteTitle": "ZNFUT - National First-Level Zero-Carbon Integrated Energy Service Provider",
@@ -111,23 +139,6 @@
       "errorNetwork": "Network error, please try again later"
     }
   },
-  "sustainability": {
-    "title": "Development Philosophy",
-    "subtitle": "With green and low-carbon development as our foundation and \"AI + Energy\" as our engine, we drive enterprises and society toward a zero-carbon future.",
-    "cards": {
-      "safety": "Green Development",
-      "safetyDesc": "Serving China's carbon peak and carbon neutrality goals, we reduce enterprise electricity costs with smart clean energy and make green the foundation of high-quality growth.",
-      "health": "Innovation Driven",
-      "healthDesc": "Leveraging a power-trading decision-support platform and intelligent algorithms, we continuously break through industry barriers to provide digital and smart energy services.",
-      "quality": "Customer Partnership",
-      "qualityDesc": "Guided by \"You use electricity, we put our heart into it,\" we provide full-lifecycle professional services to help customers cut costs, improve efficiency, and go green.",
-      "user": "Quality Assurance",
-      "userDesc": "We uphold professional, honest, innovative, and first-class service standards, with refined full-process control from design to delivery to ensure reliable service."
-    },
-    "commitment": "Our Commitment",
-    "commitmentDesc": "ZNFUT remains committed to a professional, honest, innovative, and first-class service philosophy, providing every customer with safe, efficient, and sustainable zero-carbon integrated energy services. We stand ready to work with enterprises to build a clean, low-carbon, safe, and efficient modern energy system and win a zero-carbon future together.",
-    "learnMore": "Learn More"
-  },
   "footer": {
     "desc": "A national first-level zero-carbon integrated energy service provider. With \"AI + Energy\" as the ecosystem, we provide one-stop zero-carbon integrated energy services including electricity sales, green power certificates, power trading trusteeship, and zero-carbon solutions.",
     "productSeries": "Service Series",
@@ -150,7 +161,7 @@
       "story": "Brand Story",
       "news": "News Center",
       "careers": "Careers",
-      "brand": "Development Philosophy",
+      "service": "Service",
       "partners": "Partners"
     },
     "copyright": "© {{year}} ZNFUT. All Rights Reserved.",

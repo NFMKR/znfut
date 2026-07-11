@@ -49,7 +49,7 @@ export function SearchOverlay({ open, onClose }: SearchOverlayProps) {
       { label: t('nav.products'), path: '/products' },
       { label: t('nav.support'), path: '/support' },
       { label: t('nav.news'), path: '/news' },
-      { label: t('nav.sustainability'), path: '/sustainability' },
+      { label: t('nav.service'), path: '/service' },
       { label: t('nav.about'), path: '/about' },
     ],
     [t]

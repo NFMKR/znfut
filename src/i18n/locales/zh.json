@@ -2,11 +2,39 @@
   "nav": {
     "brandName": "中能未来",
     "home": "首页",
-    "products": "产品",
-    "support": "服务支持",
-    "news": "新闻中心",
-    "sustainability": "发展理念",
-    "about": "关于我们"
+    "products": "产品与解决方案",
+    "rd": "研发技术",
+    "service": "服务",
+    "news": "新闻动态",
+    "about": "关于我们",
+    "contact": "联系我们",
+    "mall": "商城",
+    "solutions": {
+      "title": "产品与解决方案",
+      "electricitySales": "售电业务",
+      "greenCertificate": "绿电绿证交易",
+      "zeroCarbonFactory": "零碳工厂",
+      "virtualPowerPlant": "虚拟电厂",
+      "powerOm": "电力运维托管",
+      "newEnergy": "新能源投资运营"
+    },
+    "rdSubs": {
+      "title": "研发技术",
+      "vppPlatform": "中能虚拟电厂云平台"
+    },
+    "serviceSubs": {
+      "title": "服务",
+      "complaint": "投诉建议"
+    },
+    "newsSubs": {
+      "title": "新闻动态",
+      "company": "公司动态",
+      "policy": "国家相关政策"
+    },
+    "mallSubs": {
+      "title": "商城",
+      "shanghaiRetail": "上海电力用户零售套餐"
+    }
   },
   "common": {
     "siteTitle": "中能未来 - 全国一级零碳综合能源服务商",
@@ -111,23 +139,6 @@
       "errorNetwork": "网络错误，请稍后重试"
     }
   },
-  "sustainability": {
-    "title": "发展理念",
-    "subtitle": "以绿色低碳为底色，以“AI+能源”为引擎，推动企业与社会迈向零碳未来。",
-    "cards": {
-      "safety": "绿色发展",
-      "safetyDesc": "服务国家“碳达峰、碳中和”战略，以智慧清洁能源降低企业用电成本，让绿色成为高质量发展的底色。",
-      "health": "创新驱动",
-      "healthDesc": "依托电力交易辅助决策平台与智能算法，持续突破行业技术壁垒，为客户提供数字化、智能化的能源服务。",
-      "quality": "客户共生",
-      "qualityDesc": "秉承“你用电，我用心”的服务理念，提供全生命周期专业服务，助力客户降本增效、绿色转型。",
-      "user": "品质保障",
-      "userDesc": "坚持专业、诚实、创新、一流的服务标准，从方案设计到项目落地全流程精细化管控，确保服务可靠交付。"
-    },
-    "commitment": "发展承诺",
-    "commitmentDesc": "中能未来始终坚持以专业、诚实、创新、一流的服务理念，为每一位客户提供安全、高效、可持续的零碳综合能源服务。我们愿与企业携手，共建清洁低碳、安全高效的现代能源体系，共赢零碳未来。",
-    "learnMore": "了解更多"
-  },
   "footer": {
     "desc": "中能未来是全国一级零碳综合能源服务商，以“AI+能源”为生态，为企业提供售电、绿电绿证、零碳工厂、电力运维托管等一站式零碳综合能源服务，助力客户降本增效、绿色转型。",
     "productSeries": "业务系列",
@@ -150,7 +161,7 @@
       "story": "品牌故事",
       "news": "新闻中心",
       "careers": "招贤纳士",
-      "brand": "发展理念",
+      "service": "服务",
       "partners": "合作伙伴"
     },
     "copyright": "© {{year}} 中能未来 版权所有",

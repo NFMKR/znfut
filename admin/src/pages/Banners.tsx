@@ -21,11 +21,14 @@ interface Banner {
 
 const TABS = [
   { key: 'home', label: '首页横幅' },
-  { key: 'products', label: '产品页横幅' },
+  { key: 'products', label: '产品与解决方案页横幅' },
+  { key: 'rd', label: '研发技术页横幅' },
+  { key: 'service', label: '服务页横幅' },
   { key: 'support', label: '服务支持页横幅' },
-  { key: 'sustainability', label: '发展理念页横幅' },
-  { key: 'about', label: '关于我们页横幅' },
   { key: 'news', label: '新闻中心页横幅' },
+  { key: 'about', label: '关于我们页横幅' },
+  { key: 'contact', label: '联系我们页横幅' },
+  { key: 'mall', label: '商城页横幅' },
 ];
 
 const empty = {

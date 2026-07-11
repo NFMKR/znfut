@@ -1,5 +1,6 @@
 import { motion } from 'motion/react';
 import { useState, useEffect } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import { useApiData, assetUrl, useBanner } from '../hooks/useApiData';
 import { useTranslation } from 'react-i18next';
 
@@ -38,7 +39,7 @@ const NEWS_LIST = [
   }
 ];
 
-const CATEGORY_VALUES = ['全部新闻', '公司动态', '行业资讯', '项目案例'];
+const CATEGORY_VALUES = ['全部新闻', '公司动态', '行业资讯', '项目案例', '国家相关政策'];
 
 interface NewsItem {
   id: number;
@@ -51,10 +52,20 @@ interface NewsItem {
 
 export function NewsPage() {
   const { t } = useTranslation();
+  const [searchParams] = useSearchParams();
   const [activeCategory, setActiveCategory] = useState(0);
   const [visibleCount, setVisibleCount] = useState(5);
   const [loading, setLoading] = useState(false);
   const apiNews = useApiData<NewsItem[]>('/news', NEWS_LIST);
+
+  useEffect(() => {
+    const category = searchParams.get('category');
+    if (category === 'company') {
+      setActiveCategory(1);
+    } else if (category === 'policy') {
+      setActiveCategory(4);
+    }
+  }, [searchParams]);
 
   const banner = useBanner('news', {
     id: 0,
@@ -73,6 +84,7 @@ export function NewsPage() {
     t('news.categories.company'),
     t('news.categories.product'),
     t('news.categories.event'),
+    '国家相关政策',
   ];
 
   const filteredNews = apiNews.filter(item => {

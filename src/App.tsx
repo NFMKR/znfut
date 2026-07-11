@@ -10,10 +10,14 @@ import { Header } from './components/Header';
 import { Home } from './components/Home';
 import { ProductsPage } from './components/ProductsPage';
 import { ProductDetailPage } from './components/ProductDetailPage';
+import { SolutionsIndexPage, SolutionDetailPage } from './components/SolutionsPage';
+import { RDPage } from './components/RDPage';
+import { ComplaintPage } from './components/ComplaintPage';
+import { ContactPage } from './components/ContactPage';
+import { MallPage } from './components/MallPage';
 import { SupportPage } from './components/SupportPage';
 import { NewsPage } from './components/NewsPage';
 import { AboutPage } from './components/AboutPage';
-import { SustainabilityPage } from './components/SustainabilityPage';
 import { PrivacyPage } from './components/PrivacyPage';
 import { LegalPage } from './components/LegalPage';
 import { Footer } from './components/Footer';
@@ -55,10 +59,18 @@ export default function App() {
             <Route path="/" element={<Home />} />
             <Route path="/products" element={<ProductsPage />} />
             <Route path="/products/:id" element={<ProductDetailPage />} />
+            <Route path="/solutions" element={<SolutionsIndexPage />} />
+            <Route path="/solutions/:slug" element={<SolutionDetailPage />} />
+            <Route path="/rd" element={<RDPage />} />
+            <Route path="/rd/vpp-platform" element={<RDPage />} />
+            <Route path="/service" element={<ComplaintPage />} />
+            <Route path="/service/complaint" element={<ComplaintPage />} />
             <Route path="/support" element={<SupportPage />} />
             <Route path="/news" element={<NewsPage />} />
-            <Route path="/sustainability" element={<SustainabilityPage />} />
             <Route path="/about" element={<AboutPage />} />
+            <Route path="/contact" element={<ContactPage />} />
+            <Route path="/mall" element={<MallPage />} />
+            <Route path="/mall/shanghai-retail" element={<MallPage />} />
             <Route path="/privacy" element={<PrivacyPage />} />
             <Route path="/legal" element={<LegalPage />} />
           </Routes>

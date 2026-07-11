@@ -31,7 +31,7 @@ export function Footer() {
     { label: t('footer.links.story'), to: '/about' },
     { label: t('footer.links.news'), to: '/news' },
     { label: t('footer.links.careers'), to: '/about' },
-    { label: t('footer.links.brand'), to: '/sustainability' },
+    { label: t('footer.links.service'), to: '/service' },
     { label: t('footer.links.partners'), to: '/about' },
   ];
 

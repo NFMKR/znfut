@@ -302,7 +302,7 @@ async function seedContent() {
   );
   console.log('已更新首页横幅（含中/英/日三语）');
 
-  // 页面横幅：服务、服务支持、品牌理念、关于我们、新闻中心
+  // 页面横幅：产品与解决方案、服务支持、服务、关于我们、新闻中心、研发技术、联系我们、商城
   const pageBanners = [
     {
       key: 'products',
@@ -325,13 +325,43 @@ async function seedContent() {
       },
     },
     {
-      key: 'sustainability',
-      title: '品牌理念',
-      subtitle: '秉承"使绿色低碳发展成为我们的生活方式"的使命，携手清洁能源，共赢零碳未来。',
-      image: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=2000&auto=format&fit=crop',
+      key: 'service',
+      title: '服务',
+      subtitle: '您的反馈是我们持续改进的动力，欢迎留言与建议。',
+      image: 'https://images.unsplash.com/photo-1521737852567-6949f3f9f2b5?q=80&w=2000&auto=format&fit=crop',
       translations: {
-        en: { title: 'Brand Philosophy', subtitle: 'Upholding the mission of "Making green and low-carbon development our way of life," we join hands for clean energy and a win-win zero-carbon future.' },
-        ja: { title: 'ブランド理念', subtitle: '「グリーン・ローカーボン発展を私たちのライフスタイルにする」という使命のもと、クリーンエネルギーと携手しゼロカーボン未来を共に勝ち取る。' },
+        en: { title: 'Service', subtitle: 'Your feedback drives our continuous improvement. Feel free to leave a message or suggestion.' },
+        ja: { title: 'サービス', subtitle: '皆様からのフィードバックは、私たちの継続的な改善の原動力です。ご意見・ご感想をお寄せください。' },
+      },
+    },
+    {
+      key: 'rd',
+      title: '研发技术',
+      subtitle: 'AI 驱动的分布式能源聚合与调度平台，赋能零碳未来。',
+      image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2000&auto=format&fit=crop',
+      translations: {
+        en: { title: 'R&D Technology', subtitle: 'AI-driven distributed energy aggregation and dispatch platform, empowering a zero-carbon future.' },
+        ja: { title: '研究開発', subtitle: 'AI駆動の分散型エネルギー集約・運用プラットフォームで、ゼロカーボン未来を実現。' },
+      },
+    },
+    {
+      key: 'contact',
+      title: '联系我们',
+      subtitle: '期待与您携手，共建零碳未来。',
+      image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2000&auto=format&fit=crop',
+      translations: {
+        en: { title: 'Contact Us', subtitle: 'We look forward to partnering with you to build a zero-carbon future.' },
+        ja: { title: 'お問い合わせ', subtitle: '皆様と携手し、ゼロカーボン未来を共に築くことを楽しみにしています。' },
+      },
+    },
+    {
+      key: 'mall',
+      title: '商城',
+      subtitle: '便捷、透明、省心的能源零售套餐服务。',
+      image: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=2000&auto=format&fit=crop',
+      translations: {
+        en: { title: 'Mall', subtitle: 'Convenient, transparent, and worry-free energy retail package services.' },
+        ja: { title: 'ショップ', subtitle: '便利で透明性があり、安心のエネルギー小売プランサービス。' },
       },
     },
     {
@@ -364,6 +394,9 @@ async function seedContent() {
     );
   }
   console.log(`已初始化 ${pageBanners.length} 个页面横幅（含中/英/日三语）`);
+
+  // 清理已废弃的横幅 key
+  await pool.execute('DELETE FROM banners WHERE `key` = ?', ['sustainability']);
 
   // 新闻：6 条品牌对齐内容，覆盖公司动态/行业资讯/项目案例三类
   const news = [
