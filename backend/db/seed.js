@@ -279,19 +279,19 @@ async function seedContent() {
     'INSERT INTO banners (`key`, title, subtitle, image, cta_text, cta_link, translations, sort_order, is_active) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)',
     [
       'home',
-      '中能未来\n全国一级零碳综合能源服务商',
+      '中能未来 全国一级零碳综合能源服务商',
       '践行绿色低碳发展，助力社会绿色转型。以"AI+能源"为生态，打造售电、绿电绿证、零碳工厂、电力运维托管、新能源投资运营等一站式零碳综合能源服务。',
       'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=1200&auto=format&fit=crop',
       '进一步了解',
       '/about',
       JSON.stringify({
         en: {
-          title: 'ZNFUT\nNational First-Level Zero-Carbon Integrated Energy Service Provider',
+          title: 'ZNFUT National First-Level Zero-Carbon Integrated Energy Service Provider',
           subtitle: 'Practice green and low-carbon development, promote social green transformation. With "AI + Energy" as the ecosystem, we provide one-stop zero-carbon integrated energy services including electricity sales, green power & certificates, zero-carbon factories, power O&M, and new energy investment.',
           cta_text: 'Learn More',
         },
         ja: {
-          title: '中能未来\n全国一級ゼロカーボン総合エネルギーサービス企業',
+          title: '中能未来 全国一級ゼロカーボン総合エネルギーサービス企業',
           subtitle: 'グリーン・ローカーボン発展を実践し、社会のグリーン転型を推進。「AI+エネルギー」をエコシステムとし、電力販売、グリーン電力・証書、ゼロカーボン工場、電力運用保守、新エネ投資運営などのワンストップサービスを提供。',
           cta_text: '詳しく見る',
         },

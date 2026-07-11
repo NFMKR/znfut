@@ -19,6 +19,26 @@ interface Banner {
   is_active: number;
 }
 
+const PAGE_OPTIONS = [
+  { label: '首页', value: '/' },
+  { label: '关于我们', value: '/about' },
+  { label: '产品与解决方案', value: '/solutions' },
+  { label: '售电业务', value: '/solutions/electricity-sales' },
+  { label: '电力交易托管', value: '/solutions/trading-trusteeship' },
+  { label: '绿电绿证交易', value: '/solutions/green-certificates' },
+  { label: '零碳工厂', value: '/solutions/zero-carbon-factory' },
+  { label: '虚拟电厂', value: '/solutions/virtual-power-plant' },
+  { label: '电力运维托管', value: '/solutions/om-management' },
+  { label: '新能源投资运营', value: '/solutions/new-energy-investment' },
+  { label: 'ESG 可持续发展', value: '/solutions/esg-sustainability' },
+  { label: '研发技术', value: '/rd' },
+  { label: '服务', value: '/service' },
+  { label: '服务支持', value: '/support' },
+  { label: '新闻动态', value: '/news' },
+  { label: '联系我们', value: '/contact' },
+  { label: '商城', value: '/mall' },
+];
+
 const TABS = [
   { key: 'home', label: '首页横幅' },
   { key: 'products', label: '产品与解决方案页横幅' },
@@ -225,11 +245,21 @@ export default function Banners() {
                 value={form.cta_text}
                 onChange={(v) => setForm({ ...form, cta_text: v })}
               />
-              <Field
-                label="按钮链接"
-                value={form.cta_link}
-                onChange={(v) => setForm({ ...form, cta_link: v })}
-              />
+              <div className="mb-5">
+                <label className="block text-[13px] font-medium text-gray-700 mb-2">按钮链接</label>
+                <select
+                  value={form.cta_link}
+                  onChange={(e) => setForm({ ...form, cta_link: e.target.value })}
+                  className="w-full px-4 py-3 rounded-lg border border-gray-200 text-[15px] text-gray-900 focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition-colors bg-white"
+                >
+                  <option value="">请选择跳转页面</option>
+                  {PAGE_OPTIONS.map((opt) => (
+                    <option key={opt.value} value={opt.value}>
+                      {opt.label}
+                    </option>
+                  ))}
+                </select>
+              </div>
             </>
           )}
           <TranslationsField

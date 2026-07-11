@@ -1,9 +1,8 @@
 import { useEffect, useState } from 'react';
-import { Hero } from './Hero';
 import { BusinessAreas } from './BusinessAreas';
 import { LatestNews } from './LatestNews';
 import { motion, AnimatePresence } from 'motion/react';
-import { ArrowRight, ChevronLeft, ChevronRight } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useApiData, assetUrl } from '../hooks/useApiData';
 
@@ -17,7 +16,7 @@ interface Banner {
 
 const DEFAULT_BANNERS: Banner[] = [
   {
-    title: '中能未来\n全国一级零碳综合能源服务商',
+    title: '中能未来 全国一级零碳综合能源服务商',
     subtitle: '践行绿色低碳发展，助力社会绿色转型。以“AI + 能源”为生态，打造一站式零碳综合能源服务。',
     image: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=2000&auto=format&fit=crop',
     cta_text: '进一步了解',
@@ -26,7 +25,8 @@ const DEFAULT_BANNERS: Banner[] = [
 ];
 
 function CtaButton({ link, text }: { link: string; text: string }) {
-  const label = text || '进一步了解';
+  if (!text) return null;
+  const label = text;
   const to = link || '/about';
 
   if (to.startsWith('/')) {
@@ -111,10 +111,10 @@ export function MainBanner() {
               <div className="w-8 h-[1px] bg-white/60"></div>
               <span className="text-white/80 text-[11px] font-medium tracking-[0.3em] uppercase">Zero-Carbon Energy Services</span>
             </div>
-            <h1 className="text-5xl md:text-6xl lg:text-[80px] font-medium text-white leading-[1.05] tracking-tight mb-8 whitespace-pre-line">
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-medium text-white leading-[1.1] tracking-tight mb-8 whitespace-nowrap">
               {banner.title}
             </h1>
-            <p className="text-base md:text-lg text-white/80 mb-12 max-w-lg leading-relaxed font-light">
+            <p className="text-base md:text-lg text-white/80 mb-12 leading-relaxed font-light whitespace-nowrap">
               {banner.subtitle}
             </p>
 
@@ -126,34 +126,18 @@ export function MainBanner() {
       </div>
 
       {validBanners.length > 1 && (
-        <>
-          <button
-            onClick={prev}
-            className="absolute left-6 top-1/2 -translate-y-1/2 z-20 w-12 h-12 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center backdrop-blur-sm transition-colors"
-            aria-label="上一张"
-          >
-            <ChevronLeft className="w-6 h-6" />
-          </button>
-          <button
-            onClick={next}
-            className="absolute right-6 top-1/2 -translate-y-1/2 z-20 w-12 h-12 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center backdrop-blur-sm transition-colors"
-            aria-label="下一张"
-          >
-            <ChevronRight className="w-6 h-6" />
-          </button>
-          <div className="absolute bottom-8 left-1/2 -translate-x-1/2 z-20 flex items-center gap-2">
-            {validBanners.map((_, i) => (
-              <button
-                key={i}
-                onClick={() => goTo(i)}
-                className={`h-2 rounded-full transition-all ${
-                  i === index ? 'bg-white w-6' : 'bg-white/40 w-2 hover:bg-white/70'
-                }`}
-                aria-label={`切换到第 ${i + 1} 张`}
-              />
-            ))}
-          </div>
-        </>
+        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 z-20 flex items-center gap-2">
+          {validBanners.map((_, i) => (
+            <button
+              key={i}
+              onClick={() => goTo(i)}
+              className={`h-2 rounded-full transition-all ${
+                i === index ? 'bg-white w-6' : 'bg-white/40 w-2 hover:bg-white/70'
+              }`}
+              aria-label={`切换到第 ${i + 1} 张`}
+            />
+          ))}
+        </div>
       )}
     </section>
   );
@@ -163,7 +147,6 @@ export function Home() {
   return (
     <>
       <MainBanner />
-      <Hero />
       <BusinessAreas />
       <LatestNews />
     </>
