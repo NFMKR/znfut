@@ -11,6 +11,7 @@
     "mall": "Mall",
     "solutions": {
       "title": "Products & Solutions",
+      "desc": "Full-chain zero-carbon integrated energy services covering electricity sales, green power & certificates, zero-carbon factories, virtual power plants, and more.",
       "electricitySales": "Electricity Sales",
       "greenCertificate": "Green Power & Certificates",
       "zeroCarbonFactory": "Zero-Carbon Factory",
@@ -20,19 +21,23 @@
     },
     "rdSubs": {
       "title": "R&D Technology",
+      "desc": "Powered by AI and energy technology, building core capabilities such as the Virtual Power Plant cloud platform.",
       "vppPlatform": "ZNFUT VPP Cloud Platform"
     },
     "serviceSubs": {
       "title": "Service",
+      "desc": "Listen to our customers and provide professional, efficient feedback and service support.",
       "complaint": "Complaints & Suggestions"
     },
     "newsSubs": {
       "title": "News",
+      "desc": "Stay up to date with ZNFUT's latest brand updates and cutting-edge zero-carbon energy industry news.",
       "company": "Company News",
       "policy": "National Policy"
     },
     "mallSubs": {
       "title": "Mall",
+      "desc": "Convenient, transparent, and worry-free online energy retail package services.",
       "shanghaiRetail": "Shanghai Retail Power Package"
     }
   },
@@ -163,6 +168,15 @@
       "careers": "Careers",
       "service": "Service",
       "partners": "Partners"
+    },
+    "cooperation": {
+      "title": "Business Cooperation",
+      "desc": "We welcome enterprises and organizations to discuss zero-carbon integrated energy cooperation. We provide professional solutions and full-cycle service support.",
+      "phone": "Phone",
+      "email": "Email",
+      "wechat": "Add on WeChat",
+      "wechatHint": "Scan to inquire about cooperation",
+      "social": "Contact Us"
     },
     "copyright": "© {{year}} ZNFUT. All Rights Reserved.",
     "privacy": "Privacy Policy",

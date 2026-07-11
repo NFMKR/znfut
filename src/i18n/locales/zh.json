@@ -11,6 +11,7 @@
     "mall": "商城",
     "solutions": {
       "title": "产品与解决方案",
+      "desc": "覆盖售电、绿电绿证、零碳工厂、虚拟电厂等全链路零碳综合能源服务。",
       "electricitySales": "售电业务",
       "greenCertificate": "绿电绿证交易",
       "zeroCarbonFactory": "零碳工厂",
@@ -20,19 +21,23 @@
     },
     "rdSubs": {
       "title": "研发技术",
+      "desc": "以 AI 与能源科技驱动，打造虚拟电厂云平台等核心技术能力。",
       "vppPlatform": "中能虚拟电厂云平台"
     },
     "serviceSubs": {
       "title": "服务",
+      "desc": "倾听客户声音，提供专业、高效的反馈与服务支持。",
       "complaint": "投诉建议"
     },
     "newsSubs": {
       "title": "新闻动态",
+      "desc": "掌握中能未来最新品牌动态与零碳能源行业前沿资讯。",
       "company": "公司动态",
       "policy": "国家相关政策"
     },
     "mallSubs": {
       "title": "商城",
+      "desc": "便捷、透明、省心的能源零售套餐在线服务。",
       "shanghaiRetail": "上海电力用户零售套餐"
     }
   },
@@ -163,6 +168,15 @@
       "careers": "招贤纳士",
       "service": "服务",
       "partners": "合作伙伴"
+    },
+    "cooperation": {
+      "title": "业务合作",
+      "desc": "欢迎各企业、机构洽谈零碳综合能源业务合作，我们将为您提供专业的解决方案与全程服务支持。",
+      "phone": "电话咨询",
+      "email": "邮件联系",
+      "wechat": "添加微信",
+      "wechatHint": "扫码咨询业务合作",
+      "social": "联系我们"
     },
     "copyright": "© {{year}} 中能未来 版权所有",
     "privacy": "隐私政策",
