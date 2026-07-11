@@ -108,7 +108,7 @@ export function SupportPage() {
   };
 
   return (
-    <div className="pt-16 min-h-screen bg-page pb-32">
+    <div className="pt-20 min-h-screen bg-page pb-32">
       <div className="relative h-[40vh] min-h-[300px] w-full mb-24 overflow-hidden">
         <img
           src={banner.image || 'https://images.unsplash.com/photo-1521737852567-6949f3f9f2b5?q=80&w=2000&auto=format&fit=crop'}
@@ -179,7 +179,7 @@ export function SupportPage() {
                 </div>
                 <div>
                   <div className="font-medium text-gray-900 mb-2">{t('support.emailSupport')}</div>
-                  <div className="text-gray-500 text-[14px] font-light">znfut@znfut.com</div>
+                  <div className="text-gray-500 text-[14px] font-light">zhongnengfuture@163.com</div>
                 </div>
               </div>
               <div className="w-full h-[1px] bg-gray-100"></div>

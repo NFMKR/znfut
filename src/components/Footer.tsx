@@ -182,13 +182,21 @@ export function Footer() {
 
         <div className="border-t border-gray-200 pt-8 flex flex-col md:flex-row items-center justify-between gap-6 text-[12px] text-gray-400 font-light">
           <p>{t('footer.copyright', { year: new Date().getFullYear() })}</p>
-          <div className="flex gap-8">
+          <div className="flex flex-wrap items-center justify-center gap-6">
             <Link to="/privacy" className="hover:text-gray-900 transition-colors">
               {t('footer.privacy')}
             </Link>
             <Link to="/legal" className="hover:text-gray-900 transition-colors">
               {t('footer.legal')}
             </Link>
+            <a
+              href="https://beian.miit.gov.cn/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-gray-900 transition-colors"
+            >
+              浙ICP备2026033892号-1
+            </a>
           </div>
         </div>
       </div>

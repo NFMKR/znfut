@@ -33,7 +33,16 @@
       "title": "News",
       "desc": "Stay up to date with ZNFUT's latest brand updates and cutting-edge zero-carbon energy industry news.",
       "company": "Company News",
+      "industry": "Industry News",
+      "project": "Project Cases",
       "policy": "National Policy"
+    },
+    "aboutSubs": {
+      "title": "About Us",
+      "desc": "Learn about ZNFUT's brand story, corporate vision, and development history.",
+      "story": "Brand Story",
+      "vision": "Vision",
+      "timeline": "Milestones"
     },
     "mallSubs": {
       "title": "Mall",
@@ -86,7 +95,11 @@
       "all": "All News",
       "company": "Company News",
       "product": "Service News",
-      "event": "Events"
+      "event": "Events",
+      "industry": "Industry News",
+      "project": "Project Cases",
+      "policy": "National Policy",
+      "service": "Service News"
     },
     "readFull": "Read Full Article",
     "noNews": "No news available"
@@ -123,8 +136,8 @@
     },
     "contact": "Contact Us",
     "hotline": "Service Hotline",
-    "hotlineCN": "400-711-8088 (Mainland China)",
-    "hotlineGlobal": "+86 400-711-8088 (International)",
+    "hotlineCN": "18958008289 (Mainland China)",
+    "hotlineGlobal": "+86 18958008289 (International)",
     "emailSupport": "Email Support",
     "address": "Headquarters",
     "addressValue": "3F, Building 1, No. 58 Guangming Road, Zhuanghang, Fengxian District, Shanghai, China",

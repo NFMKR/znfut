@@ -34,7 +34,7 @@ export function AboutPage() {
   ];
 
   return (
-    <div className="pt-16 min-h-screen bg-page pb-32">
+    <div className="pt-20 min-h-screen bg-page pb-32">
       {/* Banner */}
       <div className="relative h-[50vh] min-h-[400px] w-full overflow-hidden">
         <img
@@ -79,7 +79,7 @@ export function AboutPage() {
         </div>
 
         {/* Story */}
-        <div className="flex flex-col lg:flex-row gap-16 mb-32 items-center">
+        <div id="story" className="flex flex-col lg:flex-row gap-16 mb-32 items-center scroll-mt-20">
           <div className="flex-1">
             <h2 className="text-3xl font-medium text-gray-900 mb-8 tracking-tight">{t('about.story')}</h2>
             <div className="w-8 h-[1px] bg-gray-400 mb-10"></div>
@@ -88,7 +88,7 @@ export function AboutPage() {
               <p>{t('about.storyP2')}</p>
               <p>{t('about.storyP3')}</p>
             </div>
-            <div className="mt-8 pt-6 border-t border-gray-100">
+            <div id="vision" className="mt-8 pt-6 border-t border-gray-100 scroll-mt-20">
               <p className="text-[15px] font-medium text-gray-900 tracking-wide">{t('about.vision')}</p>
             </div>
           </div>
@@ -105,7 +105,7 @@ export function AboutPage() {
 
         {/* Timeline - 后端无数据时隐藏整个模块 */}
         {hasBackendData && milestones.length > 0 && (
-        <div className="bg-white py-24 md:py-32 -mx-6 lg:-mx-12 px-6 lg:px-12 mt-24">
+        <div id="timeline" className="bg-white py-24 md:py-32 -mx-6 lg:-mx-12 px-6 lg:px-12 mt-24 scroll-mt-20">
           <div className="max-w-[1200px] mx-auto">
             <motion.div
               initial={{ opacity: 0, y: 20 }}

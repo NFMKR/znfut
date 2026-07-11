@@ -17,7 +17,7 @@ export function RDPage() {
   });
 
   return (
-    <div className="pt-16 min-h-screen bg-page pb-32">
+    <div className="pt-20 min-h-screen bg-page pb-32">
       <div className="relative h-[45vh] min-h-[360px] w-full overflow-hidden mb-20">
         <img
           src={banner.image || 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2000&auto=format&fit=crop'}

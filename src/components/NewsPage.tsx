@@ -62,6 +62,10 @@ export function NewsPage() {
     const category = searchParams.get('category');
     if (category === 'company') {
       setActiveCategory(1);
+    } else if (category === 'industry') {
+      setActiveCategory(2);
+    } else if (category === 'project') {
+      setActiveCategory(3);
     } else if (category === 'policy') {
       setActiveCategory(4);
     }
@@ -82,9 +86,9 @@ export function NewsPage() {
   const categoryLabels = [
     t('news.categories.all'),
     t('news.categories.company'),
-    t('news.categories.product'),
-    t('news.categories.event'),
-    '国家相关政策',
+    t('news.categories.industry'),
+    t('news.categories.project'),
+    t('news.categories.policy'),
   ];
 
   const filteredNews = apiNews.filter(item => {
@@ -110,7 +114,7 @@ export function NewsPage() {
   };
 
   return (
-    <div className="pt-16 min-h-screen bg-page pb-32">
+    <div className="pt-20 min-h-screen bg-page pb-32">
       {/* Banner */}
       <div className="relative h-[40vh] min-h-[300px] w-full mb-24 overflow-hidden">
         <img

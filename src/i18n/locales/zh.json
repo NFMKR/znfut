@@ -33,7 +33,16 @@
       "title": "新闻动态",
       "desc": "掌握中能未来最新品牌动态与零碳能源行业前沿资讯。",
       "company": "公司动态",
+      "industry": "行业资讯",
+      "project": "项目案例",
       "policy": "国家相关政策"
+    },
+    "aboutSubs": {
+      "title": "关于我们",
+      "desc": "了解中能未来的品牌故事、企业愿景与发展历程。",
+      "story": "品牌故事",
+      "vision": "企业愿景",
+      "timeline": "发展历程"
     },
     "mallSubs": {
       "title": "商城",
@@ -86,7 +95,11 @@
       "all": "全部新闻",
       "company": "公司动态",
       "product": "服务资讯",
-      "event": "展会活动"
+      "event": "展会活动",
+      "industry": "行业资讯",
+      "project": "项目案例",
+      "policy": "国家相关政策",
+      "service": "服务资讯"
     },
     "readFull": "阅读全文",
     "noNews": "暂无相关新闻"
@@ -123,8 +136,8 @@
     },
     "contact": "联系我们",
     "hotline": "服务热线",
-    "hotlineCN": "400-711-8088 (中国大陆区)",
-    "hotlineGlobal": "+86 21 5988 8888 (海外)",
+    "hotlineCN": "18958008289 (中国大陆区)",
+    "hotlineGlobal": "+86 18958008289 (海外)",
     "emailSupport": "邮箱支持",
     "address": "总部地址",
     "addressValue": "上海市奉贤区庄行光明路 58 号 1 号楼 3 层",

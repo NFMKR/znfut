@@ -14,7 +14,7 @@ export function LegalPage() {
   ];
 
   return (
-    <div className="pt-16 min-h-screen bg-white">
+    <div className="pt-20 min-h-screen bg-white">
       <div className="max-w-[820px] mx-auto px-6 lg:px-12 py-24">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -53,8 +53,8 @@ export function LegalPage() {
           <div className="mt-20 pt-10 border-t border-gray-100">
             <p className="text-gray-500 text-[13px] font-light leading-relaxed">
               {t('legal.contactPrefix')}{' '}
-              <a href="mailto:znfut@znfut.com" className="text-gray-900 underline underline-offset-4">
-                znfut@znfut.com
+              <a href="mailto:zhongnengfuture@163.com" className="text-gray-900 underline underline-offset-4">
+                zhongnengfuture@163.com
               </a>
               {t('legal.contactSuffix')}
             </p>

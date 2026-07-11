@@ -18,7 +18,7 @@ export function MallPage() {
   });
 
   return (
-    <div className="pt-16 min-h-screen bg-page pb-32">
+    <div className="pt-20 min-h-screen bg-page pb-32">
       <div className="relative h-[40vh] min-h-[300px] w-full overflow-hidden mb-20">
         <img
           src={banner.image || 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=2000&auto=format&fit=crop'}

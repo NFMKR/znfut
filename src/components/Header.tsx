@@ -1,4 +1,4 @@
-import { Search, Menu, X, ChevronDown, ArrowRight, ArrowUpRight } from 'lucide-react';
+import { Search, Menu, X, ArrowRight, ArrowUpRight } from 'lucide-react';
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Link, useLocation } from 'react-router-dom';
@@ -59,10 +59,21 @@ export function Header() {
       description: t('nav.newsSubs.desc'),
       children: [
         { label: t('nav.newsSubs.company'), path: '/news?category=company' },
+        { label: t('nav.newsSubs.industry'), path: '/news?category=industry' },
+        { label: t('nav.newsSubs.project'), path: '/news?category=project' },
         { label: t('nav.newsSubs.policy'), path: '/news?category=policy' },
       ],
     },
-    { label: t('nav.about'), path: '/about' },
+    {
+      label: t('nav.about'),
+      path: '/about',
+      description: t('nav.aboutSubs.desc'),
+      children: [
+        { label: t('nav.aboutSubs.story'), path: '/about#story' },
+        { label: t('nav.aboutSubs.vision'), path: '/about#vision' },
+        { label: t('nav.aboutSubs.timeline'), path: '/about#timeline' },
+      ],
+    },
     { label: t('nav.contact'), path: '/contact' },
     {
       label: t('nav.mall'),
@@ -96,25 +107,22 @@ export function Header() {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white/95 backdrop-blur-sm h-16 flex items-center ${
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white h-20 flex items-center ${
         isScrolled ? 'shadow-[0_1px_2px_rgb(0,0,0,0.02)]' : ''
       }`}
     >
       <div className="max-w-[1200px] mx-auto px-6 lg:px-12 flex items-center justify-between w-full">
         {/* Logo */}
-        <Link to="/" className="flex items-center gap-2 cursor-pointer group">
+        <Link to="/" className="flex items-center cursor-pointer group">
           <img
-            src="/logo.png"
+            src="/logonav.png"
             alt={t('nav.brandName')}
-            className="w-10 h-10 object-contain transition-transform group-hover:scale-105 duration-300"
+            className="h-10 object-contain transition-transform group-hover:scale-105 duration-300"
           />
-          <span className="hidden md:inline text-xl font-bold tracking-tighter leading-none text-gray-900 ml-1">
-            {t('nav.brandName')}
-          </span>
         </Link>
 
         {/* Desktop Nav */}
-        <nav className="hidden lg:flex items-center gap-7">
+        <nav className="hidden lg:flex items-center gap-10">
           {NAV_ITEMS.map((item) => {
             const active = isActive(item.path);
             const hasChildren = !!item.children?.length;
@@ -122,14 +130,11 @@ export function Header() {
               <div key={item.path} className="relative group py-2">
                 <Link
                   to={item.path}
-                  className={`relative flex items-center gap-1 text-[13px] font-medium transition-colors group ${
+                  className={`relative flex items-center gap-1 text-[15px] font-medium transition-colors group ${
                     active ? 'text-gray-900' : 'text-gray-600 hover:text-gray-900'
                   }`}
                 >
                   {item.label}
-                  {hasChildren && (
-                    <ChevronDown className="w-3 h-3 text-gray-400 group-hover:text-gray-600 transition-colors" />
-                  )}
                   {active && (
                     <span className="absolute -bottom-2 left-0 right-0 h-0.5 bg-brand rounded-full"></span>
                   )}
@@ -138,8 +143,8 @@ export function Header() {
                   )}
                 </Link>
                 {hasChildren && (
-                  <div className="fixed left-0 right-0 top-16 z-40 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 ease-out">
-                    <div className="bg-white/95 backdrop-blur-md border-t border-gray-100 shadow-[0_24px_80px_-20px_rgba(0,0,0,0.12)]">
+                  <div className="fixed left-0 right-0 top-20 z-40 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 ease-out">
+                    <div className="bg-white border-t border-gray-100 shadow-[0_24px_80px_-20px_rgba(0,0,0,0.12)]">
                       <div className="max-w-[1200px] mx-auto px-6 lg:px-12 py-14">
                         <div className="grid grid-cols-12 gap-10 lg:gap-14">
                           <div className="col-span-12 lg:col-span-4 flex flex-col justify-between lg:border-r lg:border-gray-100 lg:pr-10">

@@ -18,7 +18,7 @@ export function ContactPage() {
   });
 
   return (
-    <div className="pt-16 min-h-screen bg-page pb-32">
+    <div className="pt-20 min-h-screen bg-page pb-32">
       <div className="relative h-[40vh] min-h-[300px] w-full overflow-hidden mb-20">
         <img
           src={banner.image || 'https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2000&auto=format&fit=crop'}
@@ -56,7 +56,7 @@ export function ContactPage() {
           <div className="bg-white p-10 border border-gray-100 flex flex-col items-center text-center">
             <Mail className="w-7 h-7 text-brand mb-5" strokeWidth={1.5} />
             <h3 className="text-lg font-medium text-gray-900 mb-2">{t('support.emailSupport')}</h3>
-            <p className="text-gray-500 text-[14px] font-light">znfut@znfut.com</p>
+            <p className="text-gray-500 text-[14px] font-light">zhongnengfuture@163.com</p>
           </div>
           <div className="bg-white p-10 border border-gray-100 flex flex-col items-center text-center">
             <MapPin className="w-7 h-7 text-brand mb-5" strokeWidth={1.5} />

@@ -72,7 +72,7 @@ const SOLUTION_CONTENT: Record<string, { title: string; subtitle: string; paragr
 export function SolutionsIndexPage() {
   const { t } = useTranslation();
   return (
-    <div className="pt-16 min-h-screen bg-page pb-32">
+    <div className="pt-20 min-h-screen bg-page pb-32">
       <div className="relative h-[40vh] min-h-[300px] w-full overflow-hidden mb-24">
         <img
           src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=2000&auto=format&fit=crop"
@@ -139,14 +139,14 @@ export function SolutionDetailPage() {
 
   if (!content) {
     return (
-      <div className="pt-16 min-h-screen bg-page flex items-center justify-center">
+      <div className="pt-20 min-h-screen bg-page flex items-center justify-center">
         <p className="text-gray-500">未找到相关内容</p>
       </div>
     );
   }
 
   return (
-    <div className="pt-16 min-h-screen bg-page pb-32">
+    <div className="pt-20 min-h-screen bg-page pb-32">
       <div className="relative h-[45vh] min-h-[360px] w-full overflow-hidden mb-20">
         <img src={content.image} alt={content.title} className="w-full h-full object-cover object-center" />
         <div className="absolute inset-0 bg-black/60"></div>
